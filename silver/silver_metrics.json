@@ -1,0 +1,47 @@
+[
+  {
+    "metric": "Spot XAG/USD",
+    "value": "43.8234 USD/oz",
+    "note": "Đóng cửa 11/12/2026; giảm -64.0% từ đỉnh 121.63 (29/1/2026)"
+  },
+  {
+    "metric": "Gold/Silver Ratio (GSR)",
+    "value": "85.1 - 85.4",
+    "note": "Sát đỉnh 52W (86.9); trung bình từ 1971 là 60.5"
+  },
+  {
+    "metric": "CFTC COT Managed Money",
+    "value": "-3,400 HĐ",
+    "note": "15,667 Long / 19,067 Short; COT Index 52W = 0/100 (8/12/2026)"
+  },
+  {
+    "metric": "CFTC COT Swap Dealers",
+    "value": "-14,545 HĐ",
+    "note": "Giảm 49.3% short từ 8/2026; COT Index 52W = 100/100"
+  },
+  {
+    "metric": "COMEX Registered",
+    "value": "74.7M oz",
+    "note": "Giảm -26.6% trong 30 ngày; tỷ lệ giấy/vật chất 7.57x-7.67x"
+  },
+  {
+    "metric": "Shanghai SGE Premium",
+    "value": "+9.63% (gồm VAT) / -2.97% (Ex-VAT)",
+    "note": "Kho SGE+SHFE rút -110.8 tấn trong tuần chốt 7/12/2026"
+  },
+  {
+    "metric": "Ancarat 1 Lượng Tích Trữ 999",
+    "value": "1,536,000 - 1,589,000 VND",
+    "note": "Spread 53,000đ (3.34%); Premium bán ra +14.57% vs World Parity 1,386,940đ"
+  },
+  {
+    "metric": "Break-even Spot Price",
+    "value": "45.34 - 45.50 USD/oz",
+    "note": "Stress-test nếu mất hết premium nội địa: 50.21 USD/oz"
+  },
+  {
+    "metric": "Invalidation Level",
+    "value": "Weekly Close < 36.50 USD/oz",
+    "note": "Dừng giải ngân Lệnh 2 & 3 nếu thủng ngưỡng tuần 36.50"
+  }
+]

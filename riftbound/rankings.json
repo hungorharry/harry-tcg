@@ -1,0 +1,20 @@
+[
+  {
+    "rank_id": "R013",
+    "doc_id": "R04",
+    "subject": "Riftbound TCGplayer GMV (Q4/2025–Q3/2026)",
+    "rank_label": "#5 (Q4/25) -> #5 (Q1/26) -> #6 (Q2/26) -> #5 (Q3/26)",
+    "basis": "Xếp hạng GMV TCGplayer (trên Gundam #7–#8, cạnh tranh Lorcana #5–#8)",
+    "source_id": "S003",
+    "note": null
+  },
+  {
+    "rank_id": "R014",
+    "doc_id": "R06",
+    "subject": "Riftbound VN Buy Strategy (12/2026)",
+    "rank_label": "#1 Unleashed LGS VN (4,5–4,7M) | #2 DDP Mỹ Vendetta/Radiance | Tránh Origins LGS (5,7–8,0M)",
+    "basis": "So sánh giá LGS Việt Nam vs chi phí tự nhập DDP Mỹ & Gross EV",
+    "source_id": "S003",
+    "note": null
+  }
+]

@@ -1,0 +1,10 @@
+﻿metric,value,note
+Spot XAG/USD,43.8234 USD/oz,Đóng cửa 11/12/2026; giảm -64.0% từ đỉnh 121.63 (29/1/2026)
+Gold/Silver Ratio (GSR),85.1 - 85.4,Sát đỉnh 52W (86.9); trung bình từ 1971 là 60.5
+CFTC COT Managed Money,"-3,400 HĐ","15,667 Long / 19,067 Short; COT Index 52W = 0/100 (8/12/2026)"
+CFTC COT Swap Dealers,"-14,545 HĐ",Giảm 49.3% short từ 8/2026; COT Index 52W = 100/100
+COMEX Registered,74.7M oz,Giảm -26.6% trong 30 ngày; tỷ lệ giấy/vật chất 7.57x-7.67x
+Shanghai SGE Premium,+9.63% (gồm VAT) / -2.97% (Ex-VAT),Kho SGE+SHFE rút -110.8 tấn trong tuần chốt 7/12/2026
+Ancarat 1 Lượng Tích Trữ 999,"1,536,000 - 1,589,000 VND","Spread 53,000đ (3.34%); Premium bán ra +14.57% vs World Parity 1,386,940đ"
+Break-even Spot Price,45.34 - 45.50 USD/oz,Stress-test nếu mất hết premium nội địa: 50.21 USD/oz
+Invalidation Level,Weekly Close < 36.50 USD/oz,Dừng giải ngân Lệnh 2 & 3 nếu thủng ngưỡng tuần 36.50

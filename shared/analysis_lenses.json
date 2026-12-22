@@ -1,0 +1,114 @@
+[
+  {
+    "insight_id": "A01",
+    "lens": "Giá vốn vs First Print",
+    "principle": "Giá vốn mua vào (mẫu số ROI) và biên an toàn chi phối tỷ suất sinh lời mạnh hơn nhãn 'First Print' khi phần bù FPP thực tế nhỏ hơn tỷ lệ chênh giá mua FOMO.",
+    "source_docs": "N04, N05, N08",
+    "limitation": "Nếu NT-01 cực khan hiếm và không có Wave 2/3 (Kịch bản F), cần chuyển sang NT-02/NT-03."
+  },
+  {
+    "insight_id": "A02",
+    "lens": "Đòn bẩy số lượng & Scaling Out",
+    "principle": "Mua được gấp 2–3 lần số hộp trên cùng ngân sách cho phép chốt lời từng phần (bán 25%–30% thu hồi gốc) mà vẫn giữ 70%–75% vị thế zero-risk.",
+    "source_docs": "N05, N09, N11",
+    "limitation": "Tăng chi phí lưu kho và rủi ro thanh khoản ở quy mô lớn (>100 hộp)."
+  },
+  {
+    "insight_id": "A03",
+    "lens": "Sealed Supply Decay & Hoarder Paradox",
+    "principle": "Wave 2/3 giá rẻ bị người chơi/breaker mở tới ~88% tạo cạn kiệt nguồn cung thật, còn Wave 1 bị giới đầu cơ găm 45% tạo áp lực xả hàng khi tăng giá.",
+    "source_docs": "N10, G07",
+    "limitation": "Tỷ lệ 45%/12% trong mô hình Naruto là kịch bản minh họa cấu trúc, không phải số liệu in Bandai."
+  },
+  {
+    "insight_id": "A04",
+    "lens": "EV > Box Price Arbitrage",
+    "principle": "Khi Gross EV ($211,71) và Net EV ($179,95) vượt giá hộp ($160 ở GD05), đại lý và breaker có động lực xé hộp kiếm lời, đẩy nhanh tốc độ tiêu thụ seal.",
+    "source_docs": "G06",
+    "limitation": "Dễ bị đảo chiều nếu Bandai tung đợt reprint Wave 2 EN lớn trong năm 2027."
+  },
+  {
+    "insight_id": "A05",
+    "lens": "Ma sát xuyên biên giới Việt Nam",
+    "principle": "Phí DDP ($18), lưu kho chống ẩm ($4/năm), phí bán (10% P2P/eBay vs 21%–23% Shopee) và chênh lệch CPI/VND đẩy điểm hòa vốn thực lên +31% đến +57%.",
+    "source_docs": "N08, N11, G15",
+    "limitation": "Biểu phí sàn TMĐT và quy định thuế nhập khẩu có thể thay đổi theo chính sách."
+  },
+  {
+    "insight_id": "A06",
+    "lens": "Population Dilution (Gem Rate 90,9%)",
+    "principle": "Chất lượng in Bandai giúp 90,9% Wing Gundam Zero đạt PSA 10, làm biên giá PSA 10/Raw co hẹp về 1,3x–1,8x và đẩy dòng tiền cao cấp sang BGS Black Label.",
+    "source_docs": "G13",
+    "limitation": "Số liệu Pop Report đầy đủ của PSA/BGS/CGC chưa công bố đồng bộ."
+  },
+  {
+    "insight_id": "A07",
+    "lens": "Chi phí cơ hội & Tài sản vệ tinh",
+    "principle": "Do không tạo dòng tiền và chịu 18%–40% phí thoát hàng, Booster Box thua S&P 500 và Vàng ở kịch bản Base (+12%/năm); chỉ nên giữ 5%–10% Net Worth.",
+    "source_docs": "G16, G21",
+    "limitation": "Kịch bản Bull (+22%/năm) có thể vượt tài sản truyền thống nhưng xác suất thấp (~15%)."
+  },
+  {
+    "insight_id": "A08",
+    "lens": "Rủi ro nội bộ Bandai & Gunpla",
+    "principle": "Bandai tăng công suất in 1,5x, từng khai tử Battle Spirits Saga (23 tháng) & Gundam War EN; người chơi Gunpla không tự động chuyển đổi thành người chơi TCG.",
+    "source_docs": "G08, G11, G12",
+    "limitation": "Phim Netflix 2027 và Kỷ niệm 50 năm Gundam 2029 là biến số xúc tác chưa kiểm chứng."
+  },
+  {
+    "insight_id": "A09",
+    "lens": "Riftbound Origins Reprint Cliff & Rotation 2027",
+    "principle": "Riot giữ Origins in liên tục cho đến khi Sets 1–5 rotate (dự kiến cuối 2027), tạo trần giá trong ngắn hạn; ngược lại Spiritforged & Unleashed chưa reprint lớn nên giữ giá cao hơn Set 1.",
+    "source_docs": "R01, R03",
+    "limitation": "Riot chưa ra thông cáo văn bản ấn định ngày ngừng máy in chính xác của Origins."
+  },
+  {
+    "insight_id": "A10",
+    "lens": "Riftbound Grading Bifurcation (PSA 10 vs Black Label)",
+    "principle": "Phôi giấy Nhật giúp PSA 10 Gem Rate đạt 86%–91% và BGS 9.5+ đạt ~97%, làm xói mòn biên PSA 10 (0,7x–1,9x) và dồn toàn bộ phần bù độ hiếm sang BGS 10 Black Label ($20k–$25k).",
+    "source_docs": "R05",
+    "limitation": "Phí PSA Regular ($79.99) khiến các lá Sig/ON tầm trung dễ lỗ nếu rớt PSA 9."
+  },
+  {
+    "insight_id": "A11",
+    "lens": "Riftbound VN LGS Lag vs DDP Arbitrage",
+    "principle": "LGS Việt Nam còn neo giá tồn kho cũ (+39,5% đến +55,0% so với DDP Mỹ 25.500đ/USD ở OGN/SFD/VEN/RAD), riêng Unleashed ngang giá (4,5–4,7M vs 4,51M) và CN Jumbo rẻ hơn ~55%.",
+    "source_docs": "R02, R06",
+    "limitation": "Hàng CN chiết khấu sâu -45% đến -65% nhưng thanh khoản quốc tế hẹp hơn EN."
+  },
+  {
+    "insight_id": "A12",
+    "lens": "Riftbound Quiet Accumulation vs EV Divergence",
+    "principle": "Spiritforged có sổ lệnh mỏng nhất (79–82 listings) nhưng đắt gấp 2,39x Net EV ($68,36), ngược lại Origins sổ dày (118 listings) nhưng là set duy nhất giữ động cơ Rip-and-Ship nhờ 52,8% EV ở Rare/Epic.",
+    "source_docs": "RA01, RA02",
+    "limitation": "Chưa có chuỗi thời gian Seller Count liên tục theo tuần."
+  },
+  {
+    "insight_id": "A13",
+    "lens": "Riftbound Standard Rotation 2028 & Last Print Window",
+    "principle": "Riot ấn định Standard Rotation bắt đầu từ năm 2028; áp lực in Set 6–9 trong năm 2027 đẩy cửa sổ tắt máy in (Last Print Window) của Origins về Q2–Q3/2027.",
+    "source_docs": "RA03",
+    "limitation": "Riot chưa công bố ngày ngừng in chính thức bằng văn bản."
+  },
+  {
+    "insight_id": "A14",
+    "lens": "Riftbound Esports Drawing & Phase 2 Arbitrage",
+    "principle": "Riot dồn tính khan hiếm vào Riot Drawing (T1/Worlds, lợi suất +96% đến 4x) và gắn quà in-game LoL; ở Pha 2 đồng thời, nên chờ rũ seal dưới MSRP tuần 4–8 và lướt sóng Rare/Epic hậu Ban List.",
+    "source_docs": "RA05, RA06",
+    "limitation": "Phân khúc trên €900 có thanh khoản mỏng; giá thẻ giải đấu CN chưa qua kiểm toán."
+  },
+  {
+    "insight_id": "AL15",
+    "lens": "One Piece Grading Illusion",
+    "principle": "Bandai đạt 82,8%–92,7% Gem Rate khiến PSA 10 là chuẩn thanh khoản, không phải khan hiếm; alpha nằm ở Promo giải, Errata/ST01 Rev, độ trễ JP-EN và BGS Black Label.",
+    "source_docs": "OP01,OP02,OP03,OP04,OP05",
+    "limitation": "Chưa có 30-day Pop Momentum tách từng mã SP."
+  },
+  {
+    "insight_id": "AL16",
+    "lens": "Block Rotation 2027 Filter",
+    "principle": "Loại bỏ thẻ meta thuần túy trước mốc Block 2 rời Standard 01/04/2027, nhưng tận dụng nhịp xả tâm lý để gom mã Block X hoặc sưu tầm.",
+    "source_docs": "OP01,OP02,OP04,OP06",
+    "limitation": "Cần theo dõi danh sách cập nhật Block X mới của Bandai."
+  }
+]

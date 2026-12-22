@@ -1,0 +1,522 @@
+[
+  {
+    "entity_type": "grading",
+    "entity": "BGS",
+    "alias": "BGS"
+  },
+  {
+    "entity_type": "grading",
+    "entity": "BGS",
+    "alias": "BGS 10 Black Label"
+  },
+  {
+    "entity_type": "grading",
+    "entity": "CGC",
+    "alias": "CGC"
+  },
+  {
+    "entity_type": "grading",
+    "entity": "PCG",
+    "alias": "PCG"
+  },
+  {
+    "entity_type": "grading",
+    "entity": "PSA",
+    "alias": "GemRate"
+  },
+  {
+    "entity_type": "grading",
+    "entity": "PSA",
+    "alias": "PSA"
+  },
+  {
+    "entity_type": "grading",
+    "entity": "PSA",
+    "alias": "PSA 10"
+  },
+  {
+    "entity_type": "grading",
+    "entity": "TAG",
+    "alias": "TAG"
+  },
+  {
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP",
+    "alias": "FPP"
+  },
+  {
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP",
+    "alias": "GBBI"
+  },
+  {
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP",
+    "alias": "GHI"
+  },
+  {
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro",
+    "alias": "CPI"
+  },
+  {
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro",
+    "alias": "DDP"
+  },
+  {
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro",
+    "alias": "GSO"
+  },
+  {
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro",
+    "alias": "HS 9504"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "BANDAI TCG+",
+    "alias": "BANDAI TCG+"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "Cardmarket",
+    "alias": "Cardmarket"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "JK Market Index",
+    "alias": "JK Index"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "PriceCharting",
+    "alias": "PriceCharting"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "Shopee VN",
+    "alias": "Shopee"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "TCGplayer",
+    "alias": "TCGplayer"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "TheExpectedValue",
+    "alias": "TheExpectedValue"
+  },
+  {
+    "entity_type": "platform",
+    "entity": "eBay",
+    "alias": "eBay"
+  },
+  {
+    "entity_type": "set",
+    "entity": "EB01",
+    "alias": "EB01"
+  },
+  {
+    "entity_type": "set",
+    "entity": "EB01",
+    "alias": "Eternal Nexus"
+  },
+  {
+    "entity_type": "set",
+    "entity": "EB02",
+    "alias": "Cosmic Crisis"
+  },
+  {
+    "entity_type": "set",
+    "entity": "EB02",
+    "alias": "EB02"
+  },
+  {
+    "entity_type": "set",
+    "entity": "ED-BETA",
+    "alias": "ED-BETA"
+  },
+  {
+    "entity_type": "set",
+    "entity": "ED-BETA",
+    "alias": "Edition Beta"
+  },
+  {
+    "entity_type": "set",
+    "entity": "ED-BETA",
+    "alias": "Limited BOX Ver.β"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD01",
+    "alias": "GD01"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD01",
+    "alias": "Newtype Rising"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD02",
+    "alias": "Dual Impact"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD02",
+    "alias": "GD02"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD03",
+    "alias": "GD03"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD03",
+    "alias": "Steel Requiem"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD04",
+    "alias": "GD04"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD04",
+    "alias": "Phantom Aria"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD05",
+    "alias": "Freedom Ascension"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD05",
+    "alias": "GD-05"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD05",
+    "alias": "GD05"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD06",
+    "alias": "GD06"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD06",
+    "alias": "Stardust Trails"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD07",
+    "alias": "Blazing Fist"
+  },
+  {
+    "entity_type": "set",
+    "entity": "GD07",
+    "alias": "GD07"
+  },
+  {
+    "entity_type": "set",
+    "entity": "LGC",
+    "alias": "LGC"
+  },
+  {
+    "entity_type": "set",
+    "entity": "LGC",
+    "alias": "Legacy"
+  },
+  {
+    "entity_type": "set",
+    "entity": "NT-01",
+    "alias": "Enter: Naruto Uzumaki!"
+  },
+  {
+    "entity_type": "set",
+    "entity": "NT-01",
+    "alias": "NT-01"
+  },
+  {
+    "entity_type": "set",
+    "entity": "NT-01",
+    "alias": "NT-02"
+  },
+  {
+    "entity_type": "set",
+    "entity": "NT-01",
+    "alias": "NT-03"
+  },
+  {
+    "entity_type": "set",
+    "entity": "OGN",
+    "alias": "OGN"
+  },
+  {
+    "entity_type": "set",
+    "entity": "OGN",
+    "alias": "Origins"
+  },
+  {
+    "entity_type": "set",
+    "entity": "OP-01",
+    "alias": "Blue Bottom"
+  },
+  {
+    "entity_type": "set",
+    "entity": "OP-01",
+    "alias": "OP-01"
+  },
+  {
+    "entity_type": "set",
+    "entity": "OP-01",
+    "alias": "Romance Dawn"
+  },
+  {
+    "entity_type": "set",
+    "entity": "OP-01",
+    "alias": "White Bottom"
+  },
+  {
+    "entity_type": "set",
+    "entity": "OP-05",
+    "alias": "OP-05"
+  },
+  {
+    "entity_type": "set",
+    "entity": "RAD",
+    "alias": "RAD"
+  },
+  {
+    "entity_type": "set",
+    "entity": "RAD",
+    "alias": "Radiance"
+  },
+  {
+    "entity_type": "set",
+    "entity": "REC",
+    "alias": "REC"
+  },
+  {
+    "entity_type": "set",
+    "entity": "REC",
+    "alias": "The Reckoning"
+  },
+  {
+    "entity_type": "set",
+    "entity": "SFD",
+    "alias": "SFD"
+  },
+  {
+    "entity_type": "set",
+    "entity": "SFD",
+    "alias": "Spiritforged"
+  },
+  {
+    "entity_type": "set",
+    "entity": "UNL",
+    "alias": "UNL"
+  },
+  {
+    "entity_type": "set",
+    "entity": "UNL",
+    "alias": "Unleashed"
+  },
+  {
+    "entity_type": "set",
+    "entity": "VEN",
+    "alias": "VEN"
+  },
+  {
+    "entity_type": "set",
+    "entity": "VEN",
+    "alias": "Vendetta"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Battle Spirits Saga",
+    "alias": "Battle Spirits Saga"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Digimon TCG",
+    "alias": "Digimon"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana",
+    "alias": "Lorcana"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana",
+    "alias": "The First Chapter"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Dragon Ball",
+    "alias": "Dragon Ball Super"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Dragon Ball",
+    "alias": "FB01"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Dragon Ball",
+    "alias": "Fusion World"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Gundam Card Game",
+    "alias": "GCG"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Gundam Card Game",
+    "alias": "Gundam Card Game"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering",
+    "alias": "MTG"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering",
+    "alias": "Magic: The Gathering"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game",
+    "alias": "NARUTO CARD GAME"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game",
+    "alias": "Naruto CCG"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game",
+    "alias": "Naruto TCG"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game",
+    "alias": "One Piece"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG",
+    "alias": "Base Set"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG",
+    "alias": "Chilling Reign"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG",
+    "alias": "Evolving Skies"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG",
+    "alias": "Pokémon"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG",
+    "alias": "Shining Fates"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG",
+    "alias": "Vivid Voltage"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Baron Nashor"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Dave Guskin"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Gift of the Rift"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Nexus Nights"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Overnumber"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Riftbound"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Riot Drawing"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Standard Rotation"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "Summoner Skirmish"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "T1 2025"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG",
+    "alias": "UVS Games"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Star Wars: Unlimited",
+    "alias": "Spark of Rebellion"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Star Wars: Unlimited",
+    "alias": "Star Wars: Unlimited"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Yu-Gi-Oh!",
+    "alias": "LOB"
+  },
+  {
+    "entity_type": "tcg",
+    "entity": "Yu-Gi-Oh!",
+    "alias": "Yu-Gi-Oh!"
+  }
+]

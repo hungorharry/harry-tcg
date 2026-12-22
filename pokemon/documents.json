@@ -1,0 +1,38 @@
+[
+  {
+    "doc_id": "PK01",
+    "tcg": "Pokemon CN",
+    "title": "Hệ Sinh Thái Pokémon TCG Trung Quốc (Giản Thể) & Độc Quyền Artwork (12/2026)",
+    "category": "Chiến lược & Thị trường",
+    "summary": "Lịch sử 2022–12/2026 (30thC đồng bộ 16/09/2026, Mega Evolution 15/01/2027), định dạng Slim/Jumbo/Gem Pack, bộ tứ Pikachu 151C, Gem Pack Vol.1–7 và cơ chế WeChat/Tmall/Gym.",
+    "source_status": "verified_research_report",
+    "publication_date": "2026-12-18",
+    "verification": "Deep Research 18/12/2026 (Pokemon.cn, PriceCharting, SMZDM, eBay)",
+    "line_start": 1,
+    "line_end": 12
+  },
+  {
+    "doc_id": "PK02",
+    "tcg": "Pokemon CN",
+    "title": "Game Theory Restock, Checklist Seal 6 Điểm & Chiến Lược 2028 (Pokémon CN)",
+    "category": "Kiểm toán & Kết luận",
+    "summary": "Cú sập 30thC thủng MSRP 355 RMB, Gem Pack Vol.6 xả $25/box, 6 dấu hiệu nhận diện Reseal/Mapped (4 vs 9 rãnh đục lỗ 151), cước TQ–VN 12/2026 & Top 3 Box giữ 2028.",
+    "source_status": "verified_research_report",
+    "publication_date": "2026-12-18",
+    "verification": "Deep Research 18/12/2026 (LegitApp, Thương Đô, SMZDM, Card Ladder)",
+    "line_start": 13,
+    "line_end": 20
+  },
+  {
+    "doc_id": "PK03",
+    "tcg": "Pokemon JP/CN",
+    "title": "eBay CGC Pristine 10 Charizard & Pop Report M6a 30th Celebration (18/12/2026)",
+    "category": "Pop Report & Định giá",
+    "summary": "Đối chiếu Pop CGC vs TAG cho Charizard 137/103 & Lugia 142/103 (M6a JP): CGC Pristine 10 chiếm 51,8%–60,8% (lạm phát), TAG 10P chỉ 4,0%–5,6%, kèm giá eBay CGC 10 VNĐ.",
+    "source_status": "verified_live_lookup",
+    "publication_date": "2026-12-18",
+    "verification": "CGC Cards Pop Report, TAG Grading Pop Report & eBay 18/12/2026",
+    "line_start": 1,
+    "line_end": 21
+  }
+]

@@ -1,0 +1,7 @@
+﻿step,allocation_pct,spot_trigger_usd,ancarat_vnd_luong,condition
+Lệnh 1 (Mua),30,43.00 - 44.00,"1,560,000 - 1,595,000",Vùng giá hiện tại; khóa vị thế ở đáy COT 0/100
+Lệnh 2 (Mua),40,38.50 - 40.20,"1,395,000 - 1,458,000",Quét đáy Washout quanh FOMC 1/2027 (chia 2 đợt 20%+20%); hủy nếu đóng tuần <36.50
+Lệnh 3 (Mua),30,47.50 - 48.00,"1,722,000 - 1,740,000","Đóng tuần >47.50 VÀ COT Managed Money quay lại mua ròng >+2,000 HĐ"
+Chốt lời Đợt 1,-30,53.50 - 55.00,"~1,928,000",Spot chạm 53.5-55.0 HOẶC GSR hạ về 70
+Chốt lời Đợt 2,-40,62.00 - 65.00,"2,173,000 - 2,278,000",Spot chạm 62-65 HOẶC GSR giảm về 60
+Chốt lời Đợt 3,-30,> 72.00,"~2,524,000",Spot >72 HOẶC GSR 50-55 HOẶC COT Managed Money >+35k đến +45k HĐ

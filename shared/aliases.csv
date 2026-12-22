@@ -1,0 +1,105 @@
+﻿entity_type,entity,alias
+grading,BGS,BGS
+grading,BGS,BGS 10 Black Label
+grading,CGC,CGC
+grading,PCG,PCG
+grading,PSA,GemRate
+grading,PSA,PSA
+grading,PSA,PSA 10
+grading,TAG,TAG
+index,GBBI / GHI / FPP,FPP
+index,GBBI / GHI / FPP,GBBI
+index,GBBI / GHI / FPP,GHI
+macro,Việt Nam Logistics & Macro,CPI
+macro,Việt Nam Logistics & Macro,DDP
+macro,Việt Nam Logistics & Macro,GSO
+macro,Việt Nam Logistics & Macro,HS 9504
+platform,BANDAI TCG+,BANDAI TCG+
+platform,Cardmarket,Cardmarket
+platform,JK Market Index,JK Index
+platform,PriceCharting,PriceCharting
+platform,Shopee VN,Shopee
+platform,TCGplayer,TCGplayer
+platform,TheExpectedValue,TheExpectedValue
+platform,eBay,eBay
+set,EB01,EB01
+set,EB01,Eternal Nexus
+set,EB02,Cosmic Crisis
+set,EB02,EB02
+set,ED-BETA,ED-BETA
+set,ED-BETA,Edition Beta
+set,ED-BETA,Limited BOX Ver.β
+set,GD01,GD01
+set,GD01,Newtype Rising
+set,GD02,Dual Impact
+set,GD02,GD02
+set,GD03,GD03
+set,GD03,Steel Requiem
+set,GD04,GD04
+set,GD04,Phantom Aria
+set,GD05,Freedom Ascension
+set,GD05,GD-05
+set,GD05,GD05
+set,GD06,GD06
+set,GD06,Stardust Trails
+set,GD07,Blazing Fist
+set,GD07,GD07
+set,LGC,LGC
+set,LGC,Legacy
+set,NT-01,Enter: Naruto Uzumaki!
+set,NT-01,NT-01
+set,NT-01,NT-02
+set,NT-01,NT-03
+set,OGN,OGN
+set,OGN,Origins
+set,OP-01,Blue Bottom
+set,OP-01,OP-01
+set,OP-01,Romance Dawn
+set,OP-01,White Bottom
+set,OP-05,OP-05
+set,RAD,RAD
+set,RAD,Radiance
+set,REC,REC
+set,REC,The Reckoning
+set,SFD,SFD
+set,SFD,Spiritforged
+set,UNL,UNL
+set,UNL,Unleashed
+set,VEN,VEN
+set,VEN,Vendetta
+tcg,Battle Spirits Saga,Battle Spirits Saga
+tcg,Digimon TCG,Digimon
+tcg,Disney Lorcana,Lorcana
+tcg,Disney Lorcana,The First Chapter
+tcg,Dragon Ball,Dragon Ball Super
+tcg,Dragon Ball,FB01
+tcg,Dragon Ball,Fusion World
+tcg,Gundam Card Game,GCG
+tcg,Gundam Card Game,Gundam Card Game
+tcg,Magic: The Gathering,MTG
+tcg,Magic: The Gathering,Magic: The Gathering
+tcg,Naruto Card Game,NARUTO CARD GAME
+tcg,Naruto Card Game,Naruto CCG
+tcg,Naruto Card Game,Naruto TCG
+tcg,One Piece Card Game,One Piece
+tcg,Pokémon TCG,Base Set
+tcg,Pokémon TCG,Chilling Reign
+tcg,Pokémon TCG,Evolving Skies
+tcg,Pokémon TCG,Pokémon
+tcg,Pokémon TCG,Shining Fates
+tcg,Pokémon TCG,Vivid Voltage
+tcg,Riftbound TCG,Baron Nashor
+tcg,Riftbound TCG,Dave Guskin
+tcg,Riftbound TCG,Gift of the Rift
+tcg,Riftbound TCG,Nexus Nights
+tcg,Riftbound TCG,Overnumber
+tcg,Riftbound TCG,Riftbound
+tcg,Riftbound TCG,Riot Drawing
+tcg,Riftbound TCG,Standard Rotation
+tcg,Riftbound TCG,Summoner Skirmish
+tcg,Riftbound TCG,T1 2025
+tcg,Riftbound TCG,UVS Games
+tcg,Star Wars: Unlimited,Spark of Rebellion
+tcg,Star Wars: Unlimited,Star Wars: Unlimited
+tcg,Yu-Gi-Oh!,LOB
+tcg,Yu-Gi-Oh!,Yu-Gi-Oh!

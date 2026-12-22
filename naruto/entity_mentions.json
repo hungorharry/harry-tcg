@@ -1,0 +1,1122 @@
+[
+  {
+    "passage_id": "S001_P001",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P002",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P002",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P002",
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering"
+  },
+  {
+    "passage_id": "S001_P002",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "platform",
+    "entity": "PriceCharting"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "platform",
+    "entity": "eBay"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "tcg",
+    "entity": "Digimon TCG"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "tcg",
+    "entity": "Gundam Card Game"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P003",
+    "entity_type": "tcg",
+    "entity": "Star Wars: Unlimited"
+  },
+  {
+    "passage_id": "S001_P004",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P005",
+    "entity_type": "set",
+    "entity": "RAD"
+  },
+  {
+    "passage_id": "S001_P005",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P006",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P007",
+    "entity_type": "platform",
+    "entity": "BANDAI TCG+"
+  },
+  {
+    "passage_id": "S001_P007",
+    "entity_type": "set",
+    "entity": "VEN"
+  },
+  {
+    "passage_id": "S001_P008",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P008",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P008",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P008",
+    "entity_type": "tcg",
+    "entity": "Gundam Card Game"
+  },
+  {
+    "passage_id": "S001_P008",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P009",
+    "entity_type": "set",
+    "entity": "GD05"
+  },
+  {
+    "passage_id": "S001_P009",
+    "entity_type": "tcg",
+    "entity": "Digimon TCG"
+  },
+  {
+    "passage_id": "S001_P009",
+    "entity_type": "tcg",
+    "entity": "Gundam Card Game"
+  },
+  {
+    "passage_id": "S001_P009",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P012",
+    "entity_type": "tcg",
+    "entity": "Yu-Gi-Oh!"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "set",
+    "entity": "VEN"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P014",
+    "entity_type": "tcg",
+    "entity": "Star Wars: Unlimited"
+  },
+  {
+    "passage_id": "S001_P015",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P015",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P015",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P015",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P016",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P016",
+    "entity_type": "platform",
+    "entity": "eBay"
+  },
+  {
+    "passage_id": "S001_P016",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P016",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P016",
+    "entity_type": "set",
+    "entity": "VEN"
+  },
+  {
+    "passage_id": "S001_P016",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P017",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P018",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P018",
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering"
+  },
+  {
+    "passage_id": "S001_P018",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P018",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "set",
+    "entity": "OP-05"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Digimon TCG"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Dragon Ball"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Star Wars: Unlimited"
+  },
+  {
+    "passage_id": "S001_P019",
+    "entity_type": "tcg",
+    "entity": "Yu-Gi-Oh!"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "platform",
+    "entity": "PriceCharting"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "platform",
+    "entity": "eBay"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P020",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P022",
+    "entity_type": "grading",
+    "entity": "PSA"
+  },
+  {
+    "passage_id": "S001_P022",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P022",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P022",
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "set",
+    "entity": "OP-05"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "tcg",
+    "entity": "Digimon TCG"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P023",
+    "entity_type": "tcg",
+    "entity": "Star Wars: Unlimited"
+  },
+  {
+    "passage_id": "S001_P024",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P025",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P025",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P026",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P026",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P026",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P028",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P029",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P029",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P029",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P030",
+    "entity_type": "grading",
+    "entity": "PSA"
+  },
+  {
+    "passage_id": "S001_P030",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P030",
+    "entity_type": "platform",
+    "entity": "PriceCharting"
+  },
+  {
+    "passage_id": "S001_P030",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P030",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P031",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P032",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P032",
+    "entity_type": "platform",
+    "entity": "PriceCharting"
+  },
+  {
+    "passage_id": "S001_P032",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P032",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P033",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P033",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P035",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "tcg",
+    "entity": "Dragon Ball"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P036",
+    "entity_type": "tcg",
+    "entity": "Yu-Gi-Oh!"
+  },
+  {
+    "passage_id": "S001_P037",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P037",
+    "entity_type": "platform",
+    "entity": "PriceCharting"
+  },
+  {
+    "passage_id": "S001_P037",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P039",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P039",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P040",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P040",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P041",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P042",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "grading",
+    "entity": "PSA"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "platform",
+    "entity": "BANDAI TCG+"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "platform",
+    "entity": "PriceCharting"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "set",
+    "entity": "OP-05"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "tcg",
+    "entity": "Digimon TCG"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "tcg",
+    "entity": "Magic: The Gathering"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P043",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P044",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P045",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P046",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P047",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "platform",
+    "entity": "eBay"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P048",
+    "entity_type": "tcg",
+    "entity": "Yu-Gi-Oh!"
+  },
+  {
+    "passage_id": "S001_P049",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P049",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P049",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P049",
+    "entity_type": "tcg",
+    "entity": "Digimon TCG"
+  },
+  {
+    "passage_id": "S001_P051",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P051",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P051",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P051",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P053",
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro"
+  },
+  {
+    "passage_id": "S001_P053",
+    "entity_type": "platform",
+    "entity": "Shopee VN"
+  },
+  {
+    "passage_id": "S001_P053",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P053",
+    "entity_type": "platform",
+    "entity": "eBay"
+  },
+  {
+    "passage_id": "S001_P053",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P053",
+    "entity_type": "set",
+    "entity": "RAD"
+  },
+  {
+    "passage_id": "S001_P055",
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro"
+  },
+  {
+    "passage_id": "S001_P059",
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro"
+  },
+  {
+    "passage_id": "S001_P062",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P063",
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro"
+  },
+  {
+    "passage_id": "S001_P065",
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro"
+  },
+  {
+    "passage_id": "S001_P067",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P070",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P071",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P071",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P072",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P074",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P076",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P079",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P081",
+    "entity_type": "set",
+    "entity": "GD01"
+  },
+  {
+    "passage_id": "S001_P081",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P081",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P085",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P085",
+    "entity_type": "set",
+    "entity": "OGN"
+  },
+  {
+    "passage_id": "S001_P085",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P085",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P085",
+    "entity_type": "tcg",
+    "entity": "Riftbound TCG"
+  },
+  {
+    "passage_id": "S001_P086",
+    "entity_type": "grading",
+    "entity": "TAG"
+  },
+  {
+    "passage_id": "S001_P086",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P086",
+    "entity_type": "set",
+    "entity": "UNL"
+  },
+  {
+    "passage_id": "S001_P086",
+    "entity_type": "tcg",
+    "entity": "Pokémon TCG"
+  },
+  {
+    "passage_id": "S001_P089",
+    "entity_type": "set",
+    "entity": "OP-01"
+  },
+  {
+    "passage_id": "S001_P089",
+    "entity_type": "set",
+    "entity": "OP-05"
+  },
+  {
+    "passage_id": "S001_P089",
+    "entity_type": "tcg",
+    "entity": "Disney Lorcana"
+  },
+  {
+    "passage_id": "S001_P091",
+    "entity_type": "platform",
+    "entity": "Shopee VN"
+  },
+  {
+    "passage_id": "S001_P092",
+    "entity_type": "index",
+    "entity": "GBBI / GHI / FPP"
+  },
+  {
+    "passage_id": "S001_P092",
+    "entity_type": "platform",
+    "entity": "TCGplayer"
+  },
+  {
+    "passage_id": "S001_P092",
+    "entity_type": "platform",
+    "entity": "eBay"
+  },
+  {
+    "passage_id": "S001_P094",
+    "entity_type": "macro",
+    "entity": "Việt Nam Logistics & Macro"
+  },
+  {
+    "passage_id": "S001_P094",
+    "entity_type": "platform",
+    "entity": "BANDAI TCG+"
+  },
+  {
+    "passage_id": "S001_P094",
+    "entity_type": "set",
+    "entity": "NT-01"
+  },
+  {
+    "passage_id": "S001_P094",
+    "entity_type": "set",
+    "entity": "OP-05"
+  },
+  {
+    "passage_id": "S001_P094",
+    "entity_type": "tcg",
+    "entity": "Naruto Card Game"
+  },
+  {
+    "passage_id": "S001_P094",
+    "entity_type": "tcg",
+    "entity": "One Piece Card Game"
+  }
+]

@@ -1,0 +1,119 @@
+[
+  {
+    "index_code": "GBBI EN Main",
+    "scope_weighting": "7 Booster Box EN tiêu chuẩn (GD01–GD06, EB01), đồng trọng số",
+    "base_100": "MSRP ($119,76)",
+    "level_dec2026": 124.4,
+    "ath_level": 167.8,
+    "drawdown_pct": -25.9,
+    "status_note": "Chỉ số lõi chuẩn hóa của toàn thị trường"
+  },
+  {
+    "index_code": "GBBI Global (All EN)",
+    "scope_weighting": "8 sản phẩm EN (Beta trần 15%, 7 set chia đều 85%)",
+    "base_100": "MSRP",
+    "level_dec2026": 609.4,
+    "ath_level": 1171.2,
+    "drawdown_pct": -48.0,
+    "status_note": "Phản ánh cú điều chỉnh -51% của Edition Beta"
+  },
+  {
+    "index_code": "GBBI Japanese Main",
+    "scope_weighting": "7 Booster Box JP (GD01–GD06, EB01), đồng trọng số",
+    "base_100": "MSRP JP (¥5.808–¥6.000)",
+    "level_dec2026": 173.7,
+    "ath_level": 210.0,
+    "drawdown_pct": -17.3,
+    "status_note": "Tỷ suất % trên MSRP tốt nhưng quy mô USD & thanh khoản hẹp"
+  },
+  {
+    "index_code": "GBBI Japanese All",
+    "scope_weighting": "8 sản phẩm JP (Beta JP trần 15%)",
+    "base_100": "MSRP JP",
+    "level_dec2026": 315.5,
+    "ath_level": 420.0,
+    "drawdown_pct": -24.9,
+    "status_note": "Chịu lực cản từ đợt reprint JP 08/2026"
+  },
+  {
+    "index_code": "GBBI Asia (CN/SEA Proxy)",
+    "scope_weighting": "Rổ EN khu vực ĐNÁ + CN Beta (định giá USD)",
+    "base_100": "MSRP Khu vực",
+    "level_dec2026": 138.0,
+    "ath_level": null,
+    "drawdown_pct": null,
+    "status_note": "Ước tính từ đại lý SG/HK/CN"
+  },
+  {
+    "index_code": "GBBI Vietnam",
+    "scope_weighting": "Giá bán thực tế VN quy đổi (EN GD01–GD06 + JP GD05)",
+    "base_100": "Giá vốn nhập MSRP",
+    "level_dec2026": 132.0,
+    "ath_level": null,
+    "drawdown_pct": null,
+    "status_note": "Ước tính; giao dịch OTC/Shopee chênh +10%–18% so với Mỹ"
+  },
+  {
+    "index_code": "GBBI First Print",
+    "scope_weighting": "Chỉ bao gồm tài sản xác thực 1st Print (Edition Beta)",
+    "base_100": "MSRP Beta ($69,99)",
+    "level_dec2026": 3357.6,
+    "ath_level": 6858.1,
+    "drawdown_pct": -51.0,
+    "status_note": "Không gộp GD01 do chưa có dấu nhận diện vỏ First Print"
+  },
+  {
+    "index_code": "GBBI Sealed Case",
+    "scope_weighting": "7 thùng Sealed Case EN (12 box/thùng)",
+    "base_100": "Case MSRP ($1.437,12)",
+    "level_dec2026": 128.4,
+    "ath_level": 175.0,
+    "drawdown_pct": -26.6,
+    "status_note": "Case GD01/GD05 giữ phần bù +5% đến +15%; GD06 âm nhẹ"
+  },
+  {
+    "index_code": "GBBI Chase Card",
+    "scope_weighting": "Chỉ số thị trường thẻ đơn (TCGIndex chuẩn hóa)",
+    "base_100": "90 ngày trước = 100",
+    "level_dec2026": 103.6,
+    "ath_level": 110.3,
+    "drawdown_pct": -6.1,
+    "status_note": "7d: -0,4%; 30d: -1,6%; 90d: +3,6%; Breadth 7d: 31%"
+  },
+  {
+    "index_code": "GBBI Liquidity",
+    "scope_weighting": "Thang 0–100 theo tần suất khớp lệnh 30 ngày",
+    "base_100": "Trung vị = 50",
+    "level_dec2026": 64.0,
+    "ath_level": 85.0,
+    "drawdown_pct": -24.7,
+    "status_note": "Tốt ở GD01/GD05/GD06; mỏng ở Beta và EB01"
+  },
+  {
+    "index_code": "GBBI Hype (GHI)",
+    "scope_weighting": "Thang 0–100 (5 trụ cột phần 3)",
+    "base_100": "Trung tính = 50",
+    "level_dec2026": 62.0,
+    "ath_level": 88.0,
+    "drawdown_pct": -29.5,
+    "status_note": "Đã hạ nhiệt từ vùng hưng phấn về vùng trung tính-tích cực"
+  },
+  {
+    "index_code": "GBBI Reprint Risk",
+    "scope_weighting": "Bình quân rủi ro tái bản 7 set chính (0–100)",
+    "base_100": "Trung tính = 50",
+    "level_dec2026": 59.9,
+    "ath_level": null,
+    "drawdown_pct": null,
+    "status_note": "Mức Trung bình-Cao do mở rộng năng lực in 1,5x"
+  },
+  {
+    "index_code": "GBBI Sealed Scarcity",
+    "scope_weighting": "Thang 0–100 đo độ khan hiếm nguồn cung seal",
+    "base_100": "Trung tính = 50",
+    "level_dec2026": 56.0,
+    "ath_level": null,
+    "drawdown_pct": null,
+    "status_note": "Rất cao ở Beta/GD01; thấp ở GD03/EB01/GD06"
+  }
+]

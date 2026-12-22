@@ -1,0 +1,92 @@
+[
+  {
+    "issue_id": "Q01",
+    "doc_ids": "N01, N08",
+    "issue": "MSRP Naruto NT-01 chưa công bố chính thức; mô hình dùng mức giả định $120/hộp (tương đồng GD01).",
+    "handling": "Cần cập nhật lại bảng hòa vốn sau sự kiện Jump Festa 19–20/12/2026."
+  },
+  {
+    "issue_id": "Q02",
+    "doc_ids": "N03",
+    "issue": "Naruto Path to Hokage (2006) giao dịch $13.600 do cộng đồng r/Narutoccg báo cáo, chưa qua sàn đấu giá công khai.",
+    "handling": "Gắn nhãn (‡) và tách khỏi nhóm thanh khoản chuẩn."
+  },
+  {
+    "issue_id": "Q03",
+    "doc_ids": "N03",
+    "issue": "Magic: The Gathering (1993) thiếu chuỗi giá hộp nguyên seal chuẩn hóa cho Alpha/Beta/Unlimited/Revised.",
+    "handling": "Đối chiếu định tính qua thẻ lẻ (Alpha Black Lotus) và modern UB 2025–2026."
+  },
+  {
+    "issue_id": "Q04",
+    "doc_ids": "G02, G07, G19",
+    "issue": "Bandai không công bố sản lượng in ấn (print run) hay doanh thu tách riêng mảng thẻ bài.",
+    "handling": "Dùng doanh thu IP hợp nhất + thống kê mở thùng/tồn kho thay thế."
+  },
+  {
+    "issue_id": "Q05",
+    "doc_ids": "G03, G19",
+    "issue": "Không có chuỗi dữ liệu Google Trends, TikTok, Xiaohongshu, Discord theo thời gian thực.",
+    "handling": "Xây dựng Gundam Hype Index (GHI) từ 5 trụ cột giao dịch, bán lẻ và giải đấu."
+  },
+  {
+    "issue_id": "Q06",
+    "doc_ids": "G10",
+    "issue": "5/7 Booster Box Gundam tiêu chuẩn mới ra năm 2026 (<365 ngày dữ liệu).",
+    "handling": "Không tạo chuỗi giả lập; không vẽ RSI 365 ngày hay Moving Average dài hạn."
+  },
+  {
+    "issue_id": "Q07",
+    "doc_ids": "G10",
+    "issue": "PriceCharting trộn lẫn đơn xúc xắc Beta ($49,99) và Ver.β Nhật ($801,73) vào lịch sử Beta EN.",
+    "handling": "Áp dụng bộ lọc Outlier Filtering ±25% trong GBBI."
+  },
+  {
+    "issue_id": "Q08",
+    "doc_ids": "G13",
+    "issue": "Không có Population Report đầy đủ cho toàn bộ trò chơi trên PSA, BGS, CGC.",
+    "handling": "Dùng GemRate (09/12/2026) và PCG Pop Report kèm cảnh báo limited sample."
+  },
+  {
+    "issue_id": "Q09",
+    "doc_ids": "N08, G15",
+    "issue": "Mô phỏng Naruto VN dùng tỷ giá 26.100 VND/USD, còn mô phỏng Gundam VN dùng tỷ giá tham chiếu giả định 25.450 VND/USD.",
+    "handling": "Giữ nguyên theo từng báo cáo gốc, không tự ý trộn lẫn tham số."
+  },
+  {
+    "issue_id": "Q10",
+    "doc_ids": "R01",
+    "issue": "Ngày phát hành Set 7 The Reckoning có nguồn ghi 30/04/2027 (Mobalytics/RiftDaily) và nguồn ghi 30/06/2027 (SamuraiSwordTokyo).",
+    "handling": "Ghi nhận 30/04/2027* kèm chú thích xung đột nguồn."
+  },
+  {
+    "issue_id": "Q11",
+    "doc_ids": "R02",
+    "issue": "TCGplayer không công khai số lượng khớp lệnh 30 ngày tách riêng cho từng lá Signature lẻ; PriceCharting có độ trễ 1–2 tháng.",
+    "handling": "Dùng số liệu khớp tổng 30 ngày của Box/Case + Top 50 Sparkl.gg + TCGIndex."
+  },
+  {
+    "issue_id": "Q12",
+    "doc_ids": "R04, R05",
+    "issue": "Bảng xếp hạng ICv2 Spring/Summer 2026 nằm sau paywall; ước tính Gem Rate từ PreGradeCards (55–68%) lệch xa Pop Report thực tế GemRate (86–91%).",
+    "handling": "Ưu tiên số liệu Pop Report thực tế từ GemRate và ghi rõ giới hạn ICv2."
+  },
+  {
+    "issue_id": "Q13",
+    "doc_ids": "RA01, RA02, RA05",
+    "issue": "Thiếu chuỗi thời gian tuần của Seller Count, đơn giá sỉ UVS Games và sổ lệnh Xianyu/Bilibili; mô hình TheExpectedValue loại trừ Signature khỏi Base EV; giao dịch Trophy ($9k/$100k/$130k) chưa kiểm toán độc lập.",
+    "handling": "Cộng riêng EV Signature (+$39–$41 ở SFD) và gắn nhãn rõ nguồn chưa kiểm toán."
+  },
+  {
+    "issue_id": "DQ14",
+    "doc_ids": "OP02,OP03,OP04,OP05",
+    "issue": "PriceCharting Full Price Guide có các mức BGS Black Label / CGC Pristine gắn dấu * là giá mô hình khi chưa có giao dịch thực tế.",
+    "handling": "Gắn dấu * rõ ràng và yêu cầu đối chiếu 130point trước khi mua."
+  },
+  {
+    "issue_id": "DQ15",
+    "doc_ids": "OP02,OP03,OP04",
+    "issue": "GemRate không tách công khai Pop PSA 10 và 30-Day Momentum riêng cho từng biến thể Flagship/Errata/SP bản Nhật.",
+    "handling": "Ghi N/A thay vì suy đoán; dùng chênh lệch Raw-Slab để lọc bơm Pop."
+  }
+]

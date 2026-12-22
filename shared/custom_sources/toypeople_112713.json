@@ -1,0 +1,108 @@
+{
+  "sources": [
+    {
+      "source_id": "S_TOYPEOPLE_112713",
+      "tcg": "Naruto",
+      "file_id": "toypeople_jp_112713",
+      "original_name": "『NARUTO CARD GAME』待望のカードデザインが初公開！2027年夏に全世界同時発売が決定！",
+      "source_type": "web_article",
+      "duplicate_of": null,
+      "sha256": null,
+      "byte_count": null,
+      "line_count": null,
+      "archive_path": "https://www.toy-people.com/jp/?p=112713",
+      "note": "Toy-People JP (Gen Con 2026, 2026-07-30) + 6 ảnh trong naruto/images/toypeople_112713/"
+    }
+  ],
+  "documents": [
+    {
+      "doc_id": "N12",
+      "tcg": "Naruto",
+      "title": "NARUTO CARD GAME (Bandai 2027): Lộ Diện Thiết Kế Thẻ & Luật Chơi Tại Gen Con 2026",
+      "category": "Cơ chế & Lộ trình phát hành",
+      "summary": "Bandai Namco công bố thiết kế thẻ đầu tiên tại Gen Con 2026: phát hành toàn cầu mùa hè 2027, tích hợp NARUTO / Shippuden / BORUTO, 5 loại thẻ (Leader, Character, EX Character, Chakra, Entry) và thẻ Manga-panel Naruto & Sasuke.",
+      "source_status": "verified_web_article",
+      "publication_date": "2026-07-30",
+      "verification": "Toy-People JP (?p=112713) & X @NARUTOカードゲーム",
+      "line_start": 0,
+      "line_end": 0
+    }
+  ],
+  "passages": [
+    {
+      "passage_id": "S_TP112713_P001",
+      "doc_id": "N12",
+      "tcg": "Naruto",
+      "title": "Lộ trình phát hành toàn cầu & Series góp mặt",
+      "source_id": "S_TOYPEOPLE_112713",
+      "line_start": 0,
+      "line_end": 0,
+      "text": "Tại Gen Con 2026, Bandai Namco công bố lộ trình NARUTO CARD GAME: cập nhật thông tin tiếp theo vào 12/2026, sự kiện trải nghiệm hướng dẫn tân thủ (Teaching Event) tại các cửa hàng từ 01/2027, và phát hành đồng thời toàn cầu vào mùa hè 2027. Bộ thẻ quy tụ nhân vật từ cả 3 series: NARUTO, NARUTO Shippuden và BORUTO -NARUTO NEXT GENERATIONS-. (Ảnh: naruto/images/toypeople_112713/02_178539206380.png)",
+      "topics": "NARUTO CARD GAME; Gen Con 2026; Bandai Namco; Release Roadmap",
+      "entities": "Bandai Namco; NARUTO; Shippuden; BORUTO; Gen Con 2026",
+      "has_number": 1,
+      "claim_signals": "official_roadmap",
+      "verification": "verified"
+    },
+    {
+      "passage_id": "S_TP112713_P002",
+      "doc_id": "N12",
+      "tcg": "Naruto",
+      "title": "Cấu trúc bộ bài & Luật chơi cơ bản (15 LP, 5 loại thẻ)",
+      "source_id": "S_TOYPEOPLE_112713",
+      "line_start": 0,
+      "line_end": 0,
+      "text": "Mỗi người chơi chuẩn bị: 1 Leader Card (15 LP), Deck 50 lá, 5 Chakra Card (cam) và 1 Entry Card (đen). Điều kiện thắng là đưa LP của Leader đối thủ về 0. Để triệu hồi Character, người chơi xoay ngang (Rest) Entry Card; để kích hoạt Nhẫn thuật/kỹ năng đặc biệt thì dùng Chakra Card. Có 5 loại thẻ: Leader Card, Character Card, EX Character (át chủ bài cần điều kiện riêng, như Gamabunta), Chakra Card, và Entry Card. (Ảnh: 03_178539223930.png, 04_178539210038.png)",
+      "topics": "Gameplay; Deck Structure; Card Types; Chakra; Entry",
+      "entities": "Leader Card; Character Card; EX Character; Chakra Card; Entry Card; Gamabunta",
+      "has_number": 1,
+      "claim_signals": "official_rules",
+      "verification": "verified"
+    },
+    {
+      "passage_id": "S_TP112713_P003",
+      "doc_id": "N12",
+      "tcg": "Naruto",
+      "title": "3 Phong cách minh họa & Thẻ Manga-Panel Naruto / Sasuke",
+      "source_id": "S_TOYPEOPLE_112713",
+      "line_start": 0,
+      "line_end": 0,
+      "text": "Thiết kế thẻ sử dụng 3 nguồn art: tranh vẽ mới độc quyền (Naruto, Sasuke, Sakura, Itachi, Boruto, Jiraiya, Orochimaru, Tsunade), ảnh cắt từ anime (Ino, Shikamaru, Naruto, Sasuke), và đặc biệt là dòng thẻ Manga-Panel kết hợp khung truyện tranh gốc đen trắng với nền hoa văn Nhật Bản (Naruto & Sasuke) — tương tự công thức Manga Rare của One Piece TCG. Chỉ số trên thẻ gồm Cost (góc trên trái), DMG, POW và HP (góc trên phải). (Ảnh: 01_178539163883.jpg, 05_178539228490.png, 06_178539234236.png)",
+      "topics": "Card Design; Manga Panel; Illustration; Collectibility",
+      "entities": "Naruto; Sasuke; Sakura; Itachi; Boruto; Jiraiya; Orochimaru; Tsunade; Ino; Shikamaru",
+      "has_number": 1,
+      "claim_signals": "official_reveal",
+      "verification": "verified"
+    }
+  ],
+  "key_facts": [
+    {
+      "fact_id": "KF_TP112713_01",
+      "doc_id": "N12",
+      "source_id": "S_TOYPEOPLE_112713",
+      "subject": "NARUTO CARD GAME (Bandai)",
+      "metric": "Lộ trình sự kiện & phát hành chính thức",
+      "value_text": "12/2026 (thông tin mới) → 01/2027 (Teaching Event) → Mùa hè 2027 (Global Release)",
+      "unit": "Timeline",
+      "claim_type": "official_schedule",
+      "line_start": 0,
+      "line_end": 0,
+      "evidence": "Gen Con 2026 reveal via Toy-People JP (?p=112713)",
+      "note": "Phát hành đồng thời toàn cầu"
+    },
+    {
+      "fact_id": "KF_TP112713_02",
+      "doc_id": "N12",
+      "source_id": "S_TOYPEOPLE_112713",
+      "subject": "Cấu trúc bộ bài NARUTO CARD GAME",
+      "metric": "Thành phần Deck & 5 loại thẻ",
+      "value_text": "1 Leader (15 LP) + 50 Deck + 5 Chakra + 1 Entry",
+      "unit": "Cards",
+      "claim_type": "game_rules",
+      "line_start": 0,
+      "line_end": 0,
+      "evidence": "Toy-People JP 03_178539223930.png & 04_178539210038.png",
+      "note": "Hỗ trợ Naruto, Shippuden, Boruto"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "signal_id": 1,
+    "segment": "Riot Esports / Worlds / T1 Drops (Drawing & Serialized)",
+    "alpha_signal": "Rất tích cực: Lợi suất vượt trội (+96% đến gấp 2,6–4x MSRP), gắn vật phẩm in-game LoL và cầu cá mập toàn cầu.",
+    "recommended_action": "Ưu tiên số 1: Đăng ký mọi kỳ bốc thăm Riot Drawing (T1, Worlds, K/DA); theo dõi các đợt chiết khấu sâu dưới trend (~−30% đến −37%) trên Cardmarket.",
+    "core_risk": "Thanh khoản hẹp ở phân khúc trên €900; cần đối soát giao dịch khớp thật trước khi vào vốn lớn."
+  },
+  {
+    "signal_id": 2,
+    "segment": "Origins Booster Box (~$127)",
+    "alpha_signal": "Tích cực có điều kiện: EV cơ sở khỏe nhất ($126,29), downside sát MSRP, nhưng áp lực tái bản chưa kết thúc.",
+    "recommended_action": "Giải ngân từng phần / Chờ Q2–Q3/2027: Chỉ tăng tỷ trọng khi Seller Count TCGplayer giảm bền vững dưới 80 và xuất hiện tín hiệu cạn restock trước Rotation 2028.",
+    "core_risk": "Chi phí cơ hội chôn vốn nếu Riot tiếp tục xả pack qua các gói bundle như Gift of the Rift."
+  },
+  {
+    "signal_id": 3,
+    "segment": "Spiritforged Booster Box (~$155–$165)",
+    "alpha_signal": "Trung tính / Phân kỳ: Sổ lệnh mỏng nhất (79–82 listings), giá đang nhích lên, nhưng đắt gấp 2,39x Net EV ($68,36).",
+    "recommended_action": "Nắm giữ nếu có giá vốn thấp; tránh mua đuổi: Giá phụ thuộc lớn vào Ahri Signature ($5.708); dễ chỉnh mạnh nếu có đợt restock bất ngờ.",
+    "core_risk": "EV thực chiến yếu làm triệt tiêu động cơ bóc pack hàng ngày của giới rip-and-ship."
+  },
+  {
+    "signal_id": 4,
+    "segment": "Vendetta ($103) & Radiance (€90)",
+    "alpha_signal": "Vùng rũ bỏ dưới MSRP: Chiết khấu mạnh sau pha phát hành đồng thời.",
+    "recommended_action": "Lướt sóng chọn lọc thẻ lẻ hậu Ban List: Với hộp seal, chỉ gom khi sát giá vốn đại lý (€85–$95) nhờ biên an toàn giá vốn tốt.",
+    "core_risk": "Xác suất Ultimate Rare ở Radiance (0,025%) quá khắc nghiệt làm giảm độ hấp dẫn mở hộp."
+  },
+  {
+    "signal_id": 5,
+    "segment": "PSA 10 phổ thông (EN Unleashed/Origins/SFD)",
+    "alpha_signal": "Tiêu cực (Bẫy định giá): Gem Rate 76%–90% ép hệ số nhân PSA 10/Raw xuống vùng 1,12x–1,39x.",
+    "recommended_action": "Tránh trả >1,5x giá Raw: Chỉ săn PSA 10 ở các ngách nút thắt thật (Signature tiếng Trung Giản thể 56,7%–68,1%, Sett/Viktor/Master Yi Plated Legends).",
+    "core_risk": "Dân số PSA 10 phình nhanh khi lượng thẻ gửi chấm tăng đều hàng tuần."
+  }
+]

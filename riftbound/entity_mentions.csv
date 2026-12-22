@@ -1,0 +1,437 @@
+﻿passage_id,entity_type,entity
+S003_P001,tcg,Riftbound TCG
+S003_P002,index,GBBI / GHI / FPP
+S003_P002,platform,TCGplayer
+S003_P002,set,OGN
+S003_P002,set,RAD
+S003_P002,set,SFD
+S003_P002,set,UNL
+S003_P002,set,VEN
+S003_P002,tcg,Riftbound TCG
+S003_P003,grading,BGS
+S003_P003,grading,PSA
+S003_P003,macro,Việt Nam Logistics & Macro
+S003_P003,platform,TCGplayer
+S003_P003,set,LGC
+S003_P003,set,RAD
+S003_P003,set,UNL
+S003_P003,tcg,Disney Lorcana
+S003_P003,tcg,Gundam Card Game
+S003_P003,tcg,One Piece Card Game
+S003_P003,tcg,Riftbound TCG
+S003_P006,set,LGC
+S003_P007,grading,PSA
+S003_P007,index,GBBI / GHI / FPP
+S003_P007,set,LGC
+S003_P007,set,OGN
+S003_P007,set,RAD
+S003_P007,set,REC
+S003_P007,set,SFD
+S003_P007,set,UNL
+S003_P007,set,VEN
+S003_P007,tcg,Riftbound TCG
+S003_P008,grading,PSA
+S003_P008,index,GBBI / GHI / FPP
+S003_P008,set,REC
+S003_P008,tcg,Riftbound TCG
+S003_P010,set,RAD
+S003_P010,tcg,Riftbound TCG
+S003_P011,index,GBBI / GHI / FPP
+S003_P011,set,OGN
+S003_P011,set,SFD
+S003_P011,tcg,Riftbound TCG
+S003_P012,index,GBBI / GHI / FPP
+S003_P012,set,RAD
+S003_P012,set,UNL
+S003_P012,set,VEN
+S003_P012,tcg,Riftbound TCG
+S003_P014,platform,TCGplayer
+S003_P014,set,OGN
+S003_P014,set,RAD
+S003_P014,set,UNL
+S003_P014,tcg,Riftbound TCG
+S003_P015,platform,TCGplayer
+S003_P015,set,OGN
+S003_P015,set,RAD
+S003_P015,set,SFD
+S003_P015,set,UNL
+S003_P015,set,VEN
+S003_P015,tcg,Riftbound TCG
+S003_P016,platform,TCGplayer
+S003_P016,set,UNL
+S003_P016,tcg,Riftbound TCG
+S003_P017,set,OGN
+S003_P017,set,SFD
+S003_P017,set,UNL
+S003_P017,set,VEN
+S003_P017,tcg,Riftbound TCG
+S003_P020,platform,Cardmarket
+S003_P020,platform,PriceCharting
+S003_P020,platform,TCGplayer
+S003_P020,platform,eBay
+S003_P020,set,OGN
+S003_P020,set,REC
+S003_P021,platform,Cardmarket
+S003_P021,platform,PriceCharting
+S003_P021,platform,TCGplayer
+S003_P021,platform,eBay
+S003_P021,set,OGN
+S003_P021,set,RAD
+S003_P021,set,SFD
+S003_P021,set,UNL
+S003_P021,set,VEN
+S003_P022,platform,TCGplayer
+S003_P022,set,OGN
+S003_P022,set,SFD
+S003_P022,set,VEN
+S003_P023,platform,TCGplayer
+S003_P023,set,OGN
+S003_P023,set,SFD
+S003_P023,set,UNL
+S003_P026,platform,eBay
+S003_P026,set,OGN
+S003_P026,set,RAD
+S003_P026,set,SFD
+S003_P026,set,UNL
+S003_P026,set,VEN
+S003_P027,platform,Cardmarket
+S003_P027,platform,TCGplayer
+S003_P027,platform,eBay
+S003_P027,set,OGN
+S003_P027,set,SFD
+S003_P027,set,VEN
+S003_P027,tcg,Riftbound TCG
+S003_P029,tcg,Riftbound TCG
+S003_P030,set,OGN
+S003_P030,set,RAD
+S003_P030,set,SFD
+S003_P030,set,UNL
+S003_P030,set,VEN
+S003_P030,tcg,Riftbound TCG
+S003_P031,index,GBBI / GHI / FPP
+S003_P031,platform,PriceCharting
+S003_P031,platform,TCGplayer
+S003_P031,set,RAD
+S003_P031,set,VEN
+S003_P032,grading,PSA
+S003_P032,index,GBBI / GHI / FPP
+S003_P032,platform,PriceCharting
+S003_P032,platform,TCGplayer
+S003_P032,set,OGN
+S003_P032,set,RAD
+S003_P032,set,SFD
+S003_P032,set,VEN
+S003_P032,tcg,Riftbound TCG
+S003_P035,index,GBBI / GHI / FPP
+S003_P035,platform,TCGplayer
+S003_P035,platform,eBay
+S003_P035,set,OGN
+S003_P035,set,UNL
+S003_P035,tcg,Riftbound TCG
+S003_P036,index,GBBI / GHI / FPP
+S003_P036,set,OGN
+S003_P036,set,RAD
+S003_P036,set,REC
+S003_P036,set,SFD
+S003_P036,set,UNL
+S003_P036,set,VEN
+S003_P036,tcg,Riftbound TCG
+S003_P038,set,OGN
+S003_P038,tcg,Riftbound TCG
+S003_P039,set,LGC
+S003_P039,set,OGN
+S003_P039,set,RAD
+S003_P039,set,SFD
+S003_P039,set,UNL
+S003_P039,set,VEN
+S003_P039,tcg,Riftbound TCG
+S003_P040,set,OGN
+S003_P041,platform,eBay
+S003_P041,set,OGN
+S003_P042,index,GBBI / GHI / FPP
+S003_P042,set,OGN
+S003_P042,set,SFD
+S003_P042,set,UNL
+S003_P042,set,VEN
+S003_P044,platform,TCGplayer
+S003_P045,platform,TCGplayer
+S003_P045,tcg,Riftbound TCG
+S003_P046,set,OGN
+S003_P046,set,SFD
+S003_P046,set,UNL
+S003_P046,set,VEN
+S003_P046,tcg,Disney Lorcana
+S003_P046,tcg,Magic: The Gathering
+S003_P046,tcg,One Piece Card Game
+S003_P046,tcg,Pokémon TCG
+S003_P046,tcg,Riftbound TCG
+S003_P046,tcg,Yu-Gi-Oh!
+S003_P047,tcg,Disney Lorcana
+S003_P047,tcg,Dragon Ball
+S003_P047,tcg,Gundam Card Game
+S003_P047,tcg,One Piece Card Game
+S003_P047,tcg,Riftbound TCG
+S003_P049,tcg,Riftbound TCG
+S003_P050,tcg,Magic: The Gathering
+S003_P050,tcg,One Piece Card Game
+S003_P050,tcg,Riftbound TCG
+S003_P051,index,GBBI / GHI / FPP
+S003_P051,set,RAD
+S003_P051,tcg,Riftbound TCG
+S003_P052,grading,BGS
+S003_P052,grading,CGC
+S003_P052,grading,PSA
+S003_P052,set,RAD
+S003_P054,set,OGN
+S003_P054,set,SFD
+S003_P054,tcg,Riftbound TCG
+S003_P055,grading,PSA
+S003_P055,tcg,One Piece Card Game
+S003_P055,tcg,Riftbound TCG
+S003_P056,grading,BGS
+S003_P056,grading,PSA
+S003_P056,grading,TAG
+S003_P056,index,GBBI / GHI / FPP
+S003_P056,set,OGN
+S003_P056,set,RAD
+S003_P056,set,SFD
+S003_P056,set,UNL
+S003_P056,tcg,Riftbound TCG
+S003_P057,grading,BGS
+S003_P057,grading,CGC
+S003_P057,grading,PSA
+S003_P057,set,OGN
+S003_P057,set,RAD
+S003_P057,set,SFD
+S003_P057,set,UNL
+S003_P057,tcg,Riftbound TCG
+S003_P058,grading,BGS
+S003_P058,grading,PSA
+S003_P059,grading,PSA
+S003_P059,set,RAD
+S003_P059,tcg,Riftbound TCG
+S003_P060,grading,BGS
+S003_P060,grading,PSA
+S003_P060,set,OGN
+S003_P060,set,RAD
+S003_P060,set,SFD
+S003_P060,set,UNL
+S003_P060,set,VEN
+S003_P060,tcg,Riftbound TCG
+S003_P061,grading,BGS
+S003_P061,grading,PSA
+S003_P061,platform,eBay
+S003_P061,set,RAD
+S003_P061,tcg,Riftbound TCG
+S003_P062,macro,Việt Nam Logistics & Macro
+S003_P064,tcg,Riftbound TCG
+S003_P065,index,GBBI / GHI / FPP
+S003_P065,set,RAD
+S003_P065,tcg,Riftbound TCG
+S003_P066,macro,Việt Nam Logistics & Macro
+S003_P067,set,RAD
+S003_P067,tcg,Riftbound TCG
+S003_P068,macro,Việt Nam Logistics & Macro
+S003_P069,macro,Việt Nam Logistics & Macro
+S003_P070,platform,TCGplayer
+S003_P071,macro,Việt Nam Logistics & Macro
+S003_P071,platform,TCGplayer
+S003_P071,set,OGN
+S003_P071,set,RAD
+S003_P071,set,SFD
+S003_P071,set,UNL
+S003_P071,set,VEN
+S003_P072,index,GBBI / GHI / FPP
+S003_P072,set,OGN
+S003_P072,set,RAD
+S003_P072,set,SFD
+S003_P072,set,VEN
+S003_P072,tcg,Riftbound TCG
+S003_P073,macro,Việt Nam Logistics & Macro
+S003_P073,set,OGN
+S003_P073,set,RAD
+S003_P073,set,SFD
+S003_P073,set,UNL
+S003_P073,set,VEN
+S003_P075,grading,BGS
+S003_P075,grading,PSA
+S003_P075,index,GBBI / GHI / FPP
+S003_P075,macro,Việt Nam Logistics & Macro
+S003_P075,set,LGC
+S003_P075,set,OGN
+S003_P075,set,RAD
+S003_P075,set,SFD
+S003_P075,set,UNL
+S003_P075,set,VEN
+S003_P075,tcg,Riftbound TCG
+S004_P001,tcg,Riftbound TCG
+S004_P002,platform,Cardmarket
+S004_P002,platform,TCGplayer
+S004_P002,set,LGC
+S004_P002,set,OGN
+S004_P002,set,RAD
+S004_P002,set,SFD
+S004_P002,set,VEN
+S004_P002,tcg,Riftbound TCG
+S004_P003,grading,PSA
+S004_P003,set,OGN
+S004_P003,set,RAD
+S004_P003,set,SFD
+S004_P003,tcg,One Piece Card Game
+S004_P003,tcg,Riftbound TCG
+S004_P004,tcg,Riftbound TCG
+S004_P005,platform,Cardmarket
+S004_P005,platform,TCGplayer
+S004_P005,tcg,Riftbound TCG
+S004_P006,platform,Cardmarket
+S004_P006,platform,TCGplayer
+S004_P007,index,GBBI / GHI / FPP
+S004_P007,platform,Cardmarket
+S004_P007,platform,TCGplayer
+S004_P007,platform,eBay
+S004_P007,set,OGN
+S004_P007,set,SFD
+S004_P007,set,UNL
+S004_P008,index,GBBI / GHI / FPP
+S004_P008,platform,Cardmarket
+S004_P008,platform,TCGplayer
+S004_P008,set,OGN
+S004_P008,set,SFD
+S004_P009,index,GBBI / GHI / FPP
+S004_P009,platform,Cardmarket
+S004_P010,platform,Cardmarket
+S004_P010,platform,TCGplayer
+S004_P010,set,OGN
+S004_P010,set,RAD
+S004_P010,set,SFD
+S004_P010,set,UNL
+S004_P010,set,VEN
+S004_P010,tcg,Riftbound TCG
+S004_P012,set,RAD
+S004_P012,set,UNL
+S004_P012,tcg,Riftbound TCG
+S004_P013,platform,TCGplayer
+S004_P013,platform,TheExpectedValue
+S004_P014,index,GBBI / GHI / FPP
+S004_P014,platform,Cardmarket
+S004_P014,platform,TCGplayer
+S004_P014,set,OGN
+S004_P014,tcg,Riftbound TCG
+S004_P015,grading,PSA
+S004_P015,platform,Cardmarket
+S004_P015,platform,TCGplayer
+S004_P015,set,SFD
+S004_P015,set,UNL
+S004_P015,tcg,Riftbound TCG
+S004_P016,tcg,Riftbound TCG
+S004_P017,index,GBBI / GHI / FPP
+S004_P017,set,OGN
+S004_P017,set,VEN
+S004_P017,tcg,Riftbound TCG
+S004_P018,set,OGN
+S004_P018,tcg,Riftbound TCG
+S004_P019,set,LGC
+S004_P019,set,OGN
+S004_P019,set,REC
+S004_P019,tcg,Riftbound TCG
+S004_P020,index,GBBI / GHI / FPP
+S004_P020,platform,TCGplayer
+S004_P020,set,LGC
+S004_P020,set,OGN
+S004_P020,set,RAD
+S004_P020,set,REC
+S004_P020,set,SFD
+S004_P020,set,UNL
+S004_P020,set,VEN
+S004_P020,tcg,Riftbound TCG
+S004_P021,index,GBBI / GHI / FPP
+S004_P021,set,REC
+S004_P022,grading,PSA
+S004_P023,grading,PSA
+S004_P023,tcg,Riftbound TCG
+S004_P024,grading,BGS
+S004_P024,grading,PSA
+S004_P024,set,OGN
+S004_P024,set,SFD
+S004_P024,set,UNL
+S004_P024,tcg,One Piece Card Game
+S004_P024,tcg,Riftbound TCG
+S004_P025,grading,PSA
+S004_P025,set,RAD
+S004_P025,set,UNL
+S004_P025,tcg,Riftbound TCG
+S004_P026,grading,PSA
+S004_P026,platform,JK Market Index
+S004_P026,platform,TCGplayer
+S004_P026,platform,eBay
+S004_P026,set,OGN
+S004_P026,set,UNL
+S004_P026,tcg,Riftbound TCG
+S004_P027,set,OGN
+S004_P027,set,RAD
+S004_P027,set,UNL
+S004_P027,tcg,Riftbound TCG
+S004_P029,tcg,Riftbound TCG
+S004_P030,index,GBBI / GHI / FPP
+S004_P030,platform,Cardmarket
+S004_P030,platform,TCGplayer
+S004_P030,set,OGN
+S004_P030,set,SFD
+S004_P030,tcg,Riftbound TCG
+S004_P031,grading,PSA
+S004_P031,index,GBBI / GHI / FPP
+S004_P031,tcg,Riftbound TCG
+S004_P032,tcg,Riftbound TCG
+S004_P033,platform,Cardmarket
+S004_P033,set,LGC
+S004_P033,set,OGN
+S004_P033,set,SFD
+S004_P033,tcg,Riftbound TCG
+S004_P035,set,VEN
+S004_P036,index,GBBI / GHI / FPP
+S004_P036,set,LGC
+S004_P036,set,OGN
+S004_P036,set,RAD
+S004_P036,set,SFD
+S004_P036,set,UNL
+S004_P036,set,VEN
+S004_P037,index,GBBI / GHI / FPP
+S004_P037,set,OGN
+S004_P037,set,SFD
+S004_P038,platform,JK Market Index
+S004_P038,set,LGC
+S004_P038,set,OGN
+S004_P038,set,RAD
+S004_P038,set,UNL
+S004_P038,set,VEN
+S004_P040,grading,PSA
+S004_P040,index,GBBI / GHI / FPP
+S004_P040,platform,Cardmarket
+S004_P040,platform,TCGplayer
+S004_P040,set,OGN
+S004_P040,set,RAD
+S004_P040,set,SFD
+S004_P040,set,UNL
+S004_P040,set,VEN
+S004_P040,tcg,Riftbound TCG
+S004_P041,tcg,Riftbound TCG
+S004_P042,set,LGC
+S004_P042,set,REC
+S004_P042,tcg,Riftbound TCG
+S004_P043,index,GBBI / GHI / FPP
+S004_P043,platform,Cardmarket
+S004_P043,platform,TCGplayer
+S004_P043,platform,TheExpectedValue
+S004_P043,set,LGC
+S004_P043,set,OGN
+S004_P043,set,RAD
+S004_P043,set,REC
+S004_P043,set,SFD
+S004_P043,set,UNL
+S004_P043,set,VEN
+S004_P043,tcg,Riftbound TCG
+S004_P044,grading,PSA
+S004_P044,platform,JK Market Index
+S004_P044,platform,eBay
+S004_P044,set,RAD
+S004_P044,tcg,Riftbound TCG

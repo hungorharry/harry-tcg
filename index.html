@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harry TCG — Naruto, Riftbound &amp; One Piece Research Database</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<header>
+  <h1>HARRY TCG — NARUTO, RIFTBOUND &amp; ONE PIECE RESEARCH DATABASE v1.3</h1>
+  <p>Cơ sở dữ liệu nghiên cứu tích lũy TCG, định giá Booster Box, Slabs &amp; chi phí VN (Cập nhật 21/12/2026) — Chạy hoàn toàn offline</p>
+  <div class="stats" id="stats"></div>
+  <div class="downloads">
+    <span>Tải dữ liệu sạch:</span>
+    <a href="db/tcg_research.sqlite" download>tcg_research.sqlite (3NF)</a>
+    <a href="db/schema.sql" download>schema.sql</a>
+    <a href="riftbound/riftbound_sets.csv" download>riftbound_sets.csv</a>
+    <a href="shared/tcg_benchmarks.csv" download>tcg_benchmarks.csv</a>
+    <a href="shared/gbbi_indices.csv" download>gbbi_indices.csv</a>
+    <a href="onepiece/onepiece_arbitrage_slabs.csv" download>onepiece_arbitrage_slabs.csv</a>
+    <a href="onepiece/onepiece_snkrdunk_collection.csv" download>onepiece_snkrdunk_collection.csv</a>
+    <a href="onepiece/onepiece_manga_catalog.csv" download>onepiece_manga_catalog.csv</a>
+    <a href="onepiece/onepiece_manga_prices.csv" download>onepiece_manga_prices.csv</a>
+    <a href="onepiece/onepiece_sp_floral_prices.csv" download>onepiece_sp_floral_prices.csv</a>
+    <a href="shared/audit.json" download>audit.json</a>
+  </div>
+</header>
+
+<div class="controls">
+  <input id="q" type="search" placeholder="Tìm kiếm không dấu hoặc có dấu (vd: GD05, NT-01, OP-01, XIRR, PSA 10, DDP, Shopee)...">
+  <select id="tcgFilter">
+    <option value="ALL">Tất cả TCG (Naruto + Riftbound + One Piece)</option>
+    <option value="Naruto">Chỉ Naruto</option>
+    <option value="Riftbound">Chỉ Riftbound</option>
+    <option value="One Piece">Chỉ One Piece</option>
+  </select>
+</div>
+
+<div class="tabs" id="tabs"></div>
+<main id="content"></main>
+
+<script src="assets/db.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

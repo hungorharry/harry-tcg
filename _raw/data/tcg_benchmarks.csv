@@ -1,0 +1,22 @@
+﻿bench_id,tcg,set_name,wave_print,release_date,msrp_usd,atl_usd,price_dec2026_usd,roi_msrp_pct,cagr_msrp_pct,roi_atl_pct,liquidity,identifier
+1,One Piece,OP-01 Romance Dawn,Wave 1 (Blue Bottom),12/2022,107.76,105.0,3260.55,2925.8,133.5,3005.3,Trung bình,"Đáy hộp màu xanh, hộp case dáng cũ"
+2,One Piece,OP-01 Romance Dawn,Wave 2/Reprint (White Bottom),05/2023,107.76,120.0,1017.66,844.4,86.9,748.0,Cao,"Đáy hộp màu trắng, Post-Errata"
+3,One Piece,OP-05 Awakening of New Era,Đa đợt / Reprint,12/2023,107.76,135.0,860.51,698.5,99.9,537.4,Rất cao,Không phân biệt Wave ngoài vỏ
+4,Gundam CG,GD01 Newtype Rising,Wave 1–2 (Đồng nhất),07/2025,119.76,130.0,320.38,167.5,104.0,146.4,Cao,Không phân biệt Wave ngoài vỏ
+5,DB Fusion World,FB01 Awakened Pulse,Wave 1 → Reprint,02/2024,107.76,80.0,325.0,201.6,48.5,306.2,Trung bình,Không phân biệt Wave ngoài vỏ
+6,DB Super Masters,BT1 Galactic Battle,1st / 2nd Print,07/2017,95.76,75.0,249.95,161.0,10.8,233.3,Thấp,Khó phân biệt ngoài hộp; thanh khoản mỏng
+7,Digimon TCG,BT01-03 Special Ver. 1.0,Wave 1 → Reprint,02/2021,107.76,80.0,93.24,-13.5,-2.5,16.5,Thấp,Không phân biệt Wave; kèm Box Topper
+8,Digimon TCG,BT01-03 Special Ver. 1.5,Wave 1 → Reprint,03/2021,107.76,65.0,78.94,-26.7,-5.3,21.4,Thấp,Không phân biệt Wave
+9,Pokémon TCG,Base Set (1999),1st Edition (Shadowless),01/1999,118.44,118.44,265000.0,223642.0,31.8,223642.0,Rất thấp,Tem 1st Edition trên hộp & thẻ
+10,Pokémon TCG,Base Set (1999),Unlimited Edition,05/1999,118.44,90.0,40000.0,33672.0,23.5,44344.0,Trung bình,Không tem 1st Ed; cánh xanh/xanh dương
+11,Pokémon TCG,SWSH07 Evolving Skies,Wave 1 → Reprint 2022,08/2021,143.64,120.0,2130.68,1383.3,66.5,1675.6,Rất cao,Không phân biệt Wave ngoài vỏ
+12,Pokémon TCG,SWSH04 Vivid Voltage,Wave 1 → Đại tái bản,11/2020,143.64,100.0,324.5,125.9,14.4,224.5,Cao,Không phân biệt Wave ngoài vỏ
+13,Pokémon TCG,Shining Fates (ETB),Wave 1 → Đại tái bản,02/2021,49.99,40.0,136.37,172.8,18.9,240.9,Cao,Không phân biệt Wave ngoài vỏ
+14,Yu-Gi-Oh!,LOB (2002),1st Edition,03/2002,84.0,84.0,33095.0,39299.0,27.3,39299.0,Rất thấp,Dấu 1st Edition trên hộp (Wavy/Glossy)
+15,Yu-Gi-Oh!,LOB (2002),Unlimited (Vintage),07/2002,84.0,70.0,2850.0,3293.0,15.5,3971.0,Trung bình,Hộp 2002 không có tem 1st Edition
+16,Yu-Gi-Oh!,LOB 25th Anniversary,Reprint 2023,07/2023,96.0,75.0,250.0,160.4,32.4,233.3,Cao,Logo 25th Anniversary trên vỏ hộp
+17,Disney Lorcana,The First Chapter,Wave 1 (EN01/CM1),08/2023,143.76,143.76,650.0,352.1,57.7,352.1,Thấp–TB,"Mã lô EN01/CM1 2023, hộp không dán băng keo"
+18,Disney Lorcana,The First Chapter,Reprint (Cuối 2023/2024),12/2023,143.76,145.0,418.0,190.8,42.9,188.3,Cao,"Mã lô EN02/2024, hộp có băng keo niêm phong"
+19,Riftbound TCG,Origins (Set 1),Wave 1 vs Wave 2,10/2025,119.99,126.24,128.94,7.5,6.7,2.1,Rất cao,Đáy hộp Wave 1 chữ đậm + mã case 5ba/5bb
+20,Star Wars Unlim.,Spark of Rebellion,Wave 1 → Reprint 11/2024,03/2024,119.76,51.0,56.0,-53.2,-24.1,9.8,Trung bình,Không phân biệt Wave rõ ràng trên thị trường
+21,Naruto CCG (Cũ),The Path to Hokage,2006 Vintage (1st/Unlim),05/2006,83.76,70.0,13600.0,16137.0,28.0,19329.0,Cực thấp,Bao bì 2006 ngừng in; cực hiếm hộp nguyên seal

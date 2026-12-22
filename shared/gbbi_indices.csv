@@ -1,0 +1,14 @@
+﻿index_code,scope_weighting,base_100,level_dec2026,ath_level,drawdown_pct,status_note
+GBBI EN Main,"7 Booster Box EN tiêu chuẩn (GD01–GD06, EB01), đồng trọng số","MSRP ($119,76)",124.4,167.8,-25.9,Chỉ số lõi chuẩn hóa của toàn thị trường
+GBBI Global (All EN),"8 sản phẩm EN (Beta trần 15%, 7 set chia đều 85%)",MSRP,609.4,1171.2,-48.0,Phản ánh cú điều chỉnh -51% của Edition Beta
+GBBI Japanese Main,"7 Booster Box JP (GD01–GD06, EB01), đồng trọng số",MSRP JP (¥5.808–¥6.000),173.7,210.0,-17.3,Tỷ suất % trên MSRP tốt nhưng quy mô USD & thanh khoản hẹp
+GBBI Japanese All,8 sản phẩm JP (Beta JP trần 15%),MSRP JP,315.5,420.0,-24.9,Chịu lực cản từ đợt reprint JP 08/2026
+GBBI Asia (CN/SEA Proxy),Rổ EN khu vực ĐNÁ + CN Beta (định giá USD),MSRP Khu vực,138.0,,,Ước tính từ đại lý SG/HK/CN
+GBBI Vietnam,Giá bán thực tế VN quy đổi (EN GD01–GD06 + JP GD05),Giá vốn nhập MSRP,132.0,,,Ước tính; giao dịch OTC/Shopee chênh +10%–18% so với Mỹ
+GBBI First Print,Chỉ bao gồm tài sản xác thực 1st Print (Edition Beta),"MSRP Beta ($69,99)",3357.6,6858.1,-51.0,Không gộp GD01 do chưa có dấu nhận diện vỏ First Print
+GBBI Sealed Case,7 thùng Sealed Case EN (12 box/thùng),"Case MSRP ($1.437,12)",128.4,175.0,-26.6,Case GD01/GD05 giữ phần bù +5% đến +15%; GD06 âm nhẹ
+GBBI Chase Card,Chỉ số thị trường thẻ đơn (TCGIndex chuẩn hóa),90 ngày trước = 100,103.6,110.3,-6.1,"7d: -0,4%; 30d: -1,6%; 90d: +3,6%; Breadth 7d: 31%"
+GBBI Liquidity,Thang 0–100 theo tần suất khớp lệnh 30 ngày,Trung vị = 50,64.0,85.0,-24.7,Tốt ở GD01/GD05/GD06; mỏng ở Beta và EB01
+GBBI Hype (GHI),Thang 0–100 (5 trụ cột phần 3),Trung tính = 50,62.0,88.0,-29.5,Đã hạ nhiệt từ vùng hưng phấn về vùng trung tính-tích cực
+GBBI Reprint Risk,Bình quân rủi ro tái bản 7 set chính (0–100),Trung tính = 50,59.9,,,"Mức Trung bình-Cao do mở rộng năng lực in 1,5x"
+GBBI Sealed Scarcity,Thang 0–100 đo độ khan hiếm nguồn cung seal,Trung tính = 50,56.0,,,Rất cao ở Beta/GD01; thấp ở GD03/EB01/GD06

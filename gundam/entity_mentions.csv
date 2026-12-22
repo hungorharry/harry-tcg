@@ -1,0 +1,410 @@
+﻿passage_id,entity_type,entity
+S002_P001,index,GBBI / GHI / FPP
+S002_P001,tcg,Gundam Card Game
+S002_P002,index,GBBI / GHI / FPP
+S002_P002,platform,TCGplayer
+S002_P002,platform,eBay
+S002_P002,set,ED-BETA
+S002_P002,set,GD01
+S002_P002,set,GD05
+S002_P002,set,REC
+S002_P002,tcg,Gundam Card Game
+S002_P003,grading,PSA
+S002_P003,index,GBBI / GHI / FPP
+S002_P003,set,GD01
+S002_P003,set,GD03
+S002_P003,set,OP-01
+S002_P003,set,RAD
+S002_P003,tcg,Gundam Card Game
+S002_P003,tcg,One Piece Card Game
+S002_P004,set,ED-BETA
+S002_P004,set,GD01
+S002_P004,set,GD04
+S002_P004,set,GD05
+S002_P004,set,GD06
+S002_P005,tcg,Gundam Card Game
+S002_P006,tcg,Digimon TCG
+S002_P006,tcg,Gundam Card Game
+S002_P006,tcg,One Piece Card Game
+S002_P006,tcg,Yu-Gi-Oh!
+S002_P007,index,GBBI / GHI / FPP
+S002_P007,set,ED-BETA
+S002_P007,set,GD01
+S002_P007,set,REC
+S002_P007,set,VEN
+S002_P007,tcg,One Piece Card Game
+S002_P008,index,GBBI / GHI / FPP
+S002_P008,platform,BANDAI TCG+
+S002_P008,tcg,Gundam Card Game
+S002_P009,tcg,One Piece Card Game
+S002_P010,platform,TCGplayer
+S002_P010,set,GD01
+S002_P010,set,GD05
+S002_P010,set,LGC
+S002_P010,tcg,Gundam Card Game
+S002_P010,tcg,One Piece Card Game
+S002_P010,tcg,Yu-Gi-Oh!
+S002_P011,platform,TCGplayer
+S002_P011,set,GD05
+S002_P013,index,GBBI / GHI / FPP
+S002_P013,set,EB01
+S002_P013,set,ED-BETA
+S002_P013,set,GD01
+S002_P013,set,GD04
+S002_P013,set,GD05
+S002_P015,index,GBBI / GHI / FPP
+S002_P015,platform,TCGplayer
+S002_P015,set,GD03
+S002_P015,set,GD04
+S002_P015,set,GD05
+S002_P015,set,GD06
+S002_P015,tcg,Gundam Card Game
+S002_P016,index,GBBI / GHI / FPP
+S002_P016,platform,TCGplayer
+S002_P016,platform,eBay
+S002_P016,set,EB01
+S002_P016,set,EB02
+S002_P016,set,ED-BETA
+S002_P016,set,GD01
+S002_P016,set,GD02
+S002_P016,set,GD03
+S002_P016,set,GD04
+S002_P016,set,GD05
+S002_P016,set,GD06
+S002_P016,set,GD07
+S002_P017,platform,PriceCharting
+S002_P017,platform,TCGplayer
+S002_P017,platform,eBay
+S002_P017,tcg,Gundam Card Game
+S002_P018,index,GBBI / GHI / FPP
+S002_P018,platform,TCGplayer
+S002_P019,index,GBBI / GHI / FPP
+S002_P020,index,GBBI / GHI / FPP
+S002_P020,tcg,Gundam Card Game
+S002_P021,index,GBBI / GHI / FPP
+S002_P021,platform,TCGplayer
+S002_P021,set,EB01
+S002_P021,set,GD01
+S002_P021,set,GD04
+S002_P021,set,GD05
+S002_P021,set,GD06
+S002_P022,set,ED-BETA
+S002_P022,set,GD05
+S002_P023,grading,PSA
+S002_P023,set,ED-BETA
+S002_P023,set,GD01
+S002_P024,set,GD02
+S002_P024,set,GD03
+S002_P024,set,GD04
+S002_P026,platform,TCGplayer
+S002_P026,platform,eBay
+S002_P026,set,ED-BETA
+S002_P026,set,GD01
+S002_P027,platform,TCGplayer
+S002_P027,platform,eBay
+S002_P028,platform,TCGplayer
+S002_P028,platform,eBay
+S002_P028,set,EB01
+S002_P028,set,ED-BETA
+S002_P028,set,GD01
+S002_P028,set,GD02
+S002_P028,set,GD03
+S002_P028,set,GD04
+S002_P028,set,GD05
+S002_P028,set,GD06
+S002_P029,platform,PriceCharting
+S002_P029,platform,TCGplayer
+S002_P029,platform,eBay
+S002_P030,grading,PCG
+S002_P030,set,ED-BETA
+S002_P030,set,GD01
+S002_P030,set,GD02
+S002_P030,set,GD03
+S002_P030,set,RAD
+S002_P033,index,GBBI / GHI / FPP
+S002_P033,set,EB02
+S002_P033,set,GD01
+S002_P033,set,GD07
+S002_P033,tcg,Naruto Card Game
+S002_P034,set,GD01
+S002_P034,set,GD05
+S002_P034,tcg,One Piece Card Game
+S002_P035,set,EB01
+S002_P035,set,EB02
+S002_P035,set,ED-BETA
+S002_P035,set,GD01
+S002_P035,set,GD02
+S002_P035,set,GD03
+S002_P035,set,GD04
+S002_P035,set,GD05
+S002_P035,set,GD06
+S002_P035,tcg,Disney Lorcana
+S002_P035,tcg,Gundam Card Game
+S002_P035,tcg,One Piece Card Game
+S002_P035,tcg,Pokémon TCG
+S002_P036,index,GBBI / GHI / FPP
+S002_P039,platform,TCGplayer
+S002_P040,set,EB01
+S002_P040,set,ED-BETA
+S002_P040,set,GD01
+S002_P040,set,GD02
+S002_P040,set,GD03
+S002_P040,set,GD04
+S002_P040,set,GD05
+S002_P040,set,GD06
+S002_P041,index,GBBI / GHI / FPP
+S002_P041,set,ED-BETA
+S002_P041,set,RAD
+S002_P042,set,GD05
+S002_P043,set,EB01
+S002_P043,set,GD01
+S002_P043,set,GD05
+S002_P043,set,GD06
+S002_P045,set,ED-BETA
+S002_P045,set,GD01
+S002_P045,set,GD04
+S002_P045,set,GD05
+S002_P045,set,GD06
+S002_P045,set,VEN
+S002_P046,set,EB01
+S002_P046,set,ED-BETA
+S002_P046,set,GD01
+S002_P046,set,GD03
+S002_P046,set,GD04
+S002_P046,set,GD05
+S002_P046,set,RAD
+S002_P046,tcg,Gundam Card Game
+S002_P046,tcg,Pokémon TCG
+S002_P048,index,GBBI / GHI / FPP
+S002_P048,set,OP-01
+S002_P048,tcg,Digimon TCG
+S002_P048,tcg,Dragon Ball
+S002_P048,tcg,One Piece Card Game
+S002_P049,set,GD01
+S002_P049,set,GD02
+S002_P049,set,GD03
+S002_P049,set,GD04
+S002_P049,set,GD05
+S002_P049,set,GD06
+S002_P049,tcg,Gundam Card Game
+S002_P050,platform,eBay
+S002_P050,set,ED-BETA
+S002_P050,set,GD01
+S002_P050,set,OP-01
+S002_P050,tcg,One Piece Card Game
+S002_P051,set,EB01
+S002_P051,set,ED-BETA
+S002_P051,set,GD01
+S002_P051,set,GD02
+S002_P051,set,GD03
+S002_P051,set,GD04
+S002_P051,set,GD05
+S002_P051,set,GD06
+S002_P054,set,ED-BETA
+S002_P054,set,GD01
+S002_P054,set,GD05
+S002_P055,set,EB01
+S002_P055,set,EB02
+S002_P055,set,ED-BETA
+S002_P055,set,GD01
+S002_P055,set,GD02
+S002_P055,set,GD03
+S002_P055,set,GD04
+S002_P055,set,GD05
+S002_P055,set,GD06
+S002_P055,set,GD07
+S002_P057,set,EB01
+S002_P057,set,ED-BETA
+S002_P057,set,GD01
+S002_P057,set,GD02
+S002_P057,set,GD04
+S002_P057,set,GD05
+S002_P057,set,GD06
+S002_P057,tcg,Pokémon TCG
+S002_P058,index,GBBI / GHI / FPP
+S002_P059,index,GBBI / GHI / FPP
+S002_P060,index,GBBI / GHI / FPP
+S002_P060,platform,PriceCharting
+S002_P060,set,ED-BETA
+S002_P061,index,GBBI / GHI / FPP
+S002_P061,platform,Shopee VN
+S002_P061,set,EB01
+S002_P061,set,ED-BETA
+S002_P061,set,GD01
+S002_P061,set,GD03
+S002_P061,set,GD05
+S002_P061,set,GD06
+S002_P061,tcg,Yu-Gi-Oh!
+S002_P062,set,EB01
+S002_P062,set,GD03
+S002_P062,set,GD04
+S002_P062,set,GD05
+S002_P062,set,GD06
+S002_P064,index,GBBI / GHI / FPP
+S002_P064,tcg,Gundam Card Game
+S002_P064,tcg,Magic: The Gathering
+S002_P064,tcg,Pokémon TCG
+S002_P065,index,GBBI / GHI / FPP
+S002_P065,set,GD01
+S002_P065,set,OP-01
+S002_P065,set,UNL
+S002_P065,set,VEN
+S002_P065,tcg,Battle Spirits Saga
+S002_P065,tcg,Digimon TCG
+S002_P065,tcg,Disney Lorcana
+S002_P065,tcg,Dragon Ball
+S002_P065,tcg,Gundam Card Game
+S002_P065,tcg,Magic: The Gathering
+S002_P065,tcg,One Piece Card Game
+S002_P065,tcg,Pokémon TCG
+S002_P065,tcg,Star Wars: Unlimited
+S002_P065,tcg,Yu-Gi-Oh!
+S002_P067,tcg,One Piece Card Game
+S002_P068,index,GBBI / GHI / FPP
+S002_P069,tcg,Pokémon TCG
+S002_P070,grading,BGS
+S002_P070,grading,CGC
+S002_P070,grading,PSA
+S002_P070,set,RAD
+S002_P071,grading,BGS
+S002_P071,grading,CGC
+S002_P071,grading,PCG
+S002_P071,grading,PSA
+S002_P071,index,GBBI / GHI / FPP
+S002_P071,platform,PriceCharting
+S002_P071,platform,eBay
+S002_P071,set,ED-BETA
+S002_P071,set,GD01
+S002_P071,set,RAD
+S002_P071,tcg,Gundam Card Game
+S002_P072,grading,BGS
+S002_P072,grading,CGC
+S002_P072,grading,PSA
+S002_P072,set,GD04
+S002_P072,set,GD05
+S002_P073,grading,PSA
+S002_P073,set,GD05
+S002_P073,set,GD06
+S002_P073,set,RAD
+S002_P075,index,GBBI / GHI / FPP
+S002_P075,set,ED-BETA
+S002_P075,set,GD01
+S002_P075,set,GD04
+S002_P075,set,GD05
+S002_P075,set,GD06
+S002_P075,set,REC
+S002_P075,tcg,Gundam Card Game
+S002_P076,index,GBBI / GHI / FPP
+S002_P076,platform,TCGplayer
+S002_P076,set,EB01
+S002_P076,set,GD01
+S002_P076,set,GD03
+S002_P076,set,GD04
+S002_P076,set,GD05
+S002_P076,set,GD06
+S002_P076,set,RAD
+S002_P078,index,GBBI / GHI / FPP
+S002_P078,platform,Shopee VN
+S002_P078,set,GD05
+S002_P078,tcg,Gundam Card Game
+S002_P079,platform,Shopee VN
+S002_P079,set,GD05
+S002_P080,macro,Việt Nam Logistics & Macro
+S002_P080,set,GD05
+S002_P081,platform,Cardmarket
+S002_P081,platform,Shopee VN
+S002_P081,platform,TCGplayer
+S002_P081,platform,eBay
+S002_P082,platform,Shopee VN
+S002_P086,index,GBBI / GHI / FPP
+S002_P087,index,GBBI / GHI / FPP
+S002_P087,tcg,Pokémon TCG
+S002_P090,index,GBBI / GHI / FPP
+S002_P090,set,GD01
+S002_P090,set,GD05
+S002_P090,set,UNL
+S002_P090,tcg,Battle Spirits Saga
+S002_P090,tcg,Digimon TCG
+S002_P090,tcg,Disney Lorcana
+S002_P090,tcg,Dragon Ball
+S002_P090,tcg,Gundam Card Game
+S002_P090,tcg,Naruto Card Game
+S002_P090,tcg,One Piece Card Game
+S002_P091,set,EB01
+S002_P091,set,ED-BETA
+S002_P091,set,GD01
+S002_P091,set,GD02
+S002_P091,set,GD03
+S002_P091,set,GD04
+S002_P091,set,GD05
+S002_P091,set,GD06
+S002_P094,platform,eBay
+S002_P094,set,EB01
+S002_P094,set,EB02
+S002_P094,set,ED-BETA
+S002_P094,set,GD01
+S002_P094,set,GD02
+S002_P094,set,GD03
+S002_P094,set,GD04
+S002_P094,set,GD05
+S002_P094,set,GD06
+S002_P094,tcg,Gundam Card Game
+S002_P095,platform,BANDAI TCG+
+S002_P095,platform,TCGplayer
+S002_P095,platform,eBay
+S002_P097,grading,PCG
+S002_P097,grading,PSA
+S002_P097,index,GBBI / GHI / FPP
+S002_P097,platform,PriceCharting
+S002_P097,platform,Shopee VN
+S002_P097,platform,TCGplayer
+S002_P097,platform,eBay
+S002_P097,tcg,Battle Spirits Saga
+S002_P097,tcg,Gundam Card Game
+S002_P098,grading,BGS
+S002_P098,grading,CGC
+S002_P098,grading,PSA
+S002_P099,set,RAD
+S002_P102,platform,eBay
+S002_P102,set,ED-BETA
+S002_P102,set,GD01
+S002_P103,set,EB01
+S002_P103,set,GD02
+S002_P103,set,GD03
+S002_P103,set,GD04
+S002_P104,set,EB02
+S002_P104,set,GD05
+S002_P104,set,GD06
+S002_P104,set,GD07
+S002_P107,index,GBBI / GHI / FPP
+S002_P107,platform,BANDAI TCG+
+S002_P107,platform,TCGplayer
+S002_P107,set,ED-BETA
+S002_P107,set,GD01
+S002_P107,set,OP-01
+S002_P107,set,UNL
+S002_P107,tcg,Disney Lorcana
+S002_P107,tcg,Dragon Ball
+S002_P107,tcg,Gundam Card Game
+S002_P107,tcg,Magic: The Gathering
+S002_P107,tcg,Naruto Card Game
+S002_P107,tcg,One Piece Card Game
+S002_P107,tcg,Pokémon TCG
+S002_P107,tcg,Yu-Gi-Oh!
+S002_P108,set,GD01
+S002_P108,set,GD04
+S002_P108,set,GD05
+S002_P108,set,GD06
+S002_P108,tcg,Disney Lorcana
+S002_P108,tcg,Dragon Ball
+S002_P108,tcg,Naruto Card Game
+S002_P108,tcg,One Piece Card Game
+S002_P109,set,EB01
+S002_P109,set,ED-BETA
+S002_P109,set,GD01
+S002_P109,set,GD03
+S002_P109,set,GD04
+S002_P109,set,GD05
+S002_P109,set,GD06
+S002_P109,set,RAD
+S002_P109,tcg,Battle Spirits Saga

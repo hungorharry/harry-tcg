@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "documents": 64,
+    "sources": 9,
+    "source_lines": 1163,
+    "passages": 363,
+    "numeric_mentions": 7452,
+    "entity_mentions": 1069,
+    "key_facts": 58,
+    "analysis_lenses": 16,
+    "rankings": 14,
+    "data_quality": 15,
+    "gundam_sets": 10,
+    "gbbi_indices": 13,
+    "tcg_benchmarks": 21,
+    "riftbound_sets": 7,
+    "riftbound_alpha_signals": 5,
+    "onepiece_arbitrage_slabs": 24,
+    "onepiece_snkrdunk_collection": 10,
+    "onepiece_snkrdunk_manga_jp": 8,
+    "pokemon_cn_sets": 16
+  },
+  "integrity_check": "ok",
+  "foreign_key_check": "ok",
+  "source_line_roundtrip": "ok",
+  "data_cutoff_date": "2026-12-18",
+  "limitations": "Không có print run chính thức từ Bandai; một số giá BGS BL / CGC Pristine gắn dấu * từ Full Price Guide PriceCharting; giá SNKRDUNK Global 16/12/2026 và SNKRDUNK JP Manga Rare 17/12/2026; xác suất PSA cho OP07-051 Grade B là ước lượng từ ảnh listing."
+}

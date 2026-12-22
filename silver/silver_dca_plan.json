@@ -1,0 +1,44 @@
+[
+  {
+    "step": "Lệnh 1 (Mua)",
+    "allocation_pct": 30,
+    "spot_trigger_usd": "43.00 - 44.00",
+    "ancarat_vnd_luong": "1,560,000 - 1,595,000",
+    "condition": "Vùng giá hiện tại; khóa vị thế ở đáy COT 0/100"
+  },
+  {
+    "step": "Lệnh 2 (Mua)",
+    "allocation_pct": 40,
+    "spot_trigger_usd": "38.50 - 40.20",
+    "ancarat_vnd_luong": "1,395,000 - 1,458,000",
+    "condition": "Quét đáy Washout quanh FOMC 1/2027 (chia 2 đợt 20%+20%); hủy nếu đóng tuần <36.50"
+  },
+  {
+    "step": "Lệnh 3 (Mua)",
+    "allocation_pct": 30,
+    "spot_trigger_usd": "47.50 - 48.00",
+    "ancarat_vnd_luong": "1,722,000 - 1,740,000",
+    "condition": "Đóng tuần >47.50 VÀ COT Managed Money quay lại mua ròng >+2,000 HĐ"
+  },
+  {
+    "step": "Chốt lời Đợt 1",
+    "allocation_pct": -30,
+    "spot_trigger_usd": "53.50 - 55.00",
+    "ancarat_vnd_luong": "~1,928,000",
+    "condition": "Spot chạm 53.5-55.0 HOẶC GSR hạ về 70"
+  },
+  {
+    "step": "Chốt lời Đợt 2",
+    "allocation_pct": -40,
+    "spot_trigger_usd": "62.00 - 65.00",
+    "ancarat_vnd_luong": "2,173,000 - 2,278,000",
+    "condition": "Spot chạm 62-65 HOẶC GSR giảm về 60"
+  },
+  {
+    "step": "Chốt lời Đợt 3",
+    "allocation_pct": -30,
+    "spot_trigger_usd": "> 72.00",
+    "ancarat_vnd_luong": "~2,524,000",
+    "condition": "Spot >72 HOẶC GSR 50-55 HOẶC COT Managed Money >+35k đến +45k HĐ"
+  }
+]

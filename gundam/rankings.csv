@@ -1,0 +1,12 @@
+﻿rank_id,doc_id,subject,rank_label,basis,source_id,note
+R001,G09,ED-BETA (Edition Beta EN),"Hạng #1 – A Tier (88,0/100)","Đa yếu tố 100 điểm (Tái định giá 13, Lịch sử 15, Khan hiếm 15, Chase 14.5)",S002,
+R002,G09,GD01 (Newtype Rising),"Hạng #2 – A Tier (86,0/100)","Đa yếu tố 100 điểm (Tái định giá 13.5, Lịch sử 14.5, Thanh khoản 13.5)",S002,
+R003,G09,GD05 (Freedom Ascension),"Hạng #3 – A Tier (85,0/100)","Đa yếu tố 100 điểm (Chase 15, Thanh khoản 14.5, IP 10)",S002,
+R004,G09,GD02 (Dual Impact),"Hạng #4 – C Tier (66,0/100)",Đa yếu tố 100 điểm,S002,
+R005,G09,GD04 (Phantom Aria),"Hạng #5 – C Tier (65,5/100)","Đa yếu tố 100 điểm (EV dương, dưới MSRP)",S002,
+R006,G09,GD06 (Stardust Trails),"Hạng #6 – C Tier (64,0/100)",Đa yếu tố 100 điểm,S002,
+R007,G09,GD03 (Steel Requiem),"Hạng #7 – D Tier (59,5/100)",Đa yếu tố 100 điểm,S002,
+R008,G09,EB01 (Eternal Nexus),"Hạng #8 – D Tier (50,0/100)",Đa yếu tố 100 điểm,S002,
+R009,G09,Đáng sưu tầm nhất,#1 ED-BETA | #2 GD01 | #3 GD05,Xếp hạng mục tiêu độc lập,S002,
+R010,G09,Tiềm năng dài hạn cao nhất,#1 GD05 | #2 GD01 | #3 ED-BETA,Xếp hạng mục tiêu độc lập (Risk/Reward & Base Set),S002,
+R011,G09,Đang bị định giá thấp (Undervalued),"#1 GD05 (-24,4%) | #2 GD04 (-9,2%) | #3 GD06 (-1,7%)",Sealed Premium âm,S002,

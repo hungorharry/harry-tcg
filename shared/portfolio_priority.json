@@ -1,0 +1,26 @@
+[
+  {
+    "priority": 1,
+    "asset": "Bitcoin (BTC)",
+    "role": "Tài sản lõi (Core Growth & Thanh khoản 24/7)",
+    "suggested_allocation_pct": "60% - 70%",
+    "entry_strategy": "Tích lũy chính; phí giao dịch ~0.1%, thanh khoản tức thì 24/7",
+    "reference_link": "Sàn giao dịch uy tín (Spot / Ví lạnh)"
+  },
+  {
+    "priority": 2,
+    "asset": "Bạc miếng 1 lượng Ancarat (999)",
+    "role": "Phòng thủ vật chất & Bắt đáy Washout",
+    "suggested_allocation_pct": "20% - 25%",
+    "entry_strategy": "DCA 3 lệnh: 30% quanh 1.56-1.59M | 40% vùng quét 1.40-1.46M | 30% vượt Spot $47.5 (Hủy nếu đóng tuần <$36.5)",
+    "reference_link": "https://giabac.ancarat.com/"
+  },
+  {
+    "priority": 3,
+    "asset": "Riftbound TCG (Sets 1-5 & Riot Drawing)",
+    "role": "Tài sản vệ tinh đam mê & Đột biến dài hạn (2028+)",
+    "suggested_allocation_pct": "10% - 15%",
+    "entry_strategy": "Unleashed mua Boxx Shop (4.40M); OGN/SFD/VEN/RAD đặt Mỹ qua Florida 7% (~15.16M); đăng ký mọi Riot Drawing MSRP",
+    "reference_link": "https://tcgplayer.com/product/635368 | https://boxxgame.vn | https://merch.riotgames.com"
+  }
+]

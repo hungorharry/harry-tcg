@@ -1,0 +1,8 @@
+{
+  "created_at": "2026-12-13",
+  "data_cutoff_date": "2026-12-17",
+  "database_name": "Naruto, Gundam, Riftbound & One Piece TCG Research Database v1.1",
+  "gundam_msrp_en": "$119.76 USD ($69.99 Edition Beta)",
+  "naruto_msrp_assumption": "$120 USD illustrative until Jump Festa 19-20/12/2026",
+  "schema_reference": "Christy_database v1.0 compatible + domain tables (gundam_sets, gbbi_indices, tcg_benchmarks)"
+}
