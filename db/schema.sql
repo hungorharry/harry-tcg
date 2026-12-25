@@ -580,3 +580,112 @@ SELECT
     evidence_snkr_path
 FROM onepiece_sp_floral_prices
 ORDER BY en_market_usd DESC NULLS LAST;
+
+-- Bảng gộp từ Firebase 18/12/2026
+DROP TABLE IF EXISTS pokemon_cn_sets;
+DROP TABLE IF EXISTS pokemon_grading_pop;
+DROP TABLE IF EXISTS fee_profiles;
+DROP TABLE IF EXISTS ebay_listings;
+DROP TABLE IF EXISTS komptcg_verified_sales;
+DROP TABLE IF EXISTS snkrdunk_quotes;
+DROP TABLE IF EXISTS cards;
+CREATE TABLE cards (
+    card_id TEXT PRIMARY KEY,
+    card_code TEXT,
+    card_name TEXT,
+    character_name TEXT,
+    language TEXT,
+    rarity TEXT,
+    block_status TEXT,
+    vn_liquidity_tier INTEGER
+);
+
+CREATE TABLE snkrdunk_quotes (
+    quote_id INTEGER PRIMARY KEY,
+    card_id TEXT NOT NULL REFERENCES cards(card_id),
+    market_region TEXT,
+    currency TEXT,
+    purchase_fee_pct REAL,
+    raw_a_price REAL,
+    raw_b_price REAL,
+    psa9_price REAL,
+    psa10_price REAL,
+    snkrdunk_url TEXT,
+    snapshot_date TEXT,
+    note TEXT
+);
+
+CREATE TABLE komptcg_verified_sales (
+    komp_id INTEGER PRIMARY KEY,
+    card_id TEXT NOT NULL REFERENCES cards(card_id),
+    grade TEXT,
+    komp_value_usd REAL,
+    avg_last5_usd REAL,
+    population INTEGER,
+    sales_volume INTEGER,
+    latest_sale_note TEXT
+);
+
+CREATE TABLE ebay_listings (
+    item_id TEXT PRIMARY KEY,
+    card_id TEXT NOT NULL REFERENCES cards(card_id),
+    store_name TEXT,
+    asking_price_usd REAL,
+    has_best_offer INTEGER,
+    is_1_of_1 INTEGER,
+    local_image_webp TEXT,
+    listing_url TEXT,
+    scraped_date TEXT,
+    card_code TEXT,
+    title TEXT,
+    target_offer_18pct_usd REAL,
+    landed_vn_bundle5_usd REAL,
+    is_key_char INTEGER,
+    multi_qty_note TEXT,
+    local_ref TEXT,
+    img_url TEXT
+);
+
+CREATE TABLE fee_profiles (
+    profile_id TEXT PRIMARY KEY,
+    grading_fee_usd REAL,
+    fx_pct REAL,
+    ship_per_card_usd REAL,
+    exit_slippage_pct REAL,
+    turnaround_days INTEGER
+);
+
+CREATE TABLE pokemon_grading_pop (
+    pop_id INTEGER PRIMARY KEY,
+    set_code TEXT,
+    card_number TEXT,
+    card_name TEXT,
+    language TEXT,
+    grader TEXT,
+    total_pop INTEGER,
+    pristine_10 INTEGER,
+    gem_mint_10 INTEGER,
+    grade_9_5 INTEGER,
+    grade_9 INTEGER,
+    grade_8_5_or_less INTEGER,
+    pristine_pct REAL,
+    snapshot_date TEXT,
+    source_url TEXT
+);
+
+CREATE TABLE pokemon_cn_sets (
+    row_id INTEGER PRIMARY KEY,
+    tier TEXT,
+    set_name_en TEXT,
+    set_name_cn TEXT,
+    set_code TEXT,
+    box_type TEXT,
+    release_ym TEXT,
+    chase_card TEXT,
+    msrp_rmb TEXT,
+    cn_market_rmb TEXT,
+    ebay_intl_usd TEXT,
+    print_status TEXT,
+    risks TEXT,
+    source_url TEXT
+);

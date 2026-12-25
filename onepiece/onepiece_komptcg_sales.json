@@ -1,0 +1,82 @@
+[
+  {
+    "komp_id": 1,
+    "card_id": "ST18-002_JP_TARGET",
+    "grade": "PSA 10",
+    "komp_value_usd": 145.0,
+    "avg_last5_usd": 125.04,
+    "population": 799,
+    "sales_volume": 122,
+    "latest_sale_note": "SNKRDUNK $125-$145 Dec 11-17"
+  },
+  {
+    "komp_id": 2,
+    "card_id": "ST18-002_JP_TARGET",
+    "grade": "CGC PRI 10",
+    "komp_value_usd": 200.0,
+    "avg_last5_usd": null,
+    "population": null,
+    "sales_volume": 27,
+    "latest_sale_note": "Last sold $200"
+  },
+  {
+    "komp_id": 3,
+    "card_id": "OP12-014_JP_TARGET",
+    "grade": "PSA 10",
+    "komp_value_usd": 323.31,
+    "avg_last5_usd": 300.66,
+    "population": 3012,
+    "sales_volume": 318,
+    "latest_sale_note": "SNKRD $285-$310 Dec 13-16"
+  },
+  {
+    "komp_id": 4,
+    "card_id": "OP11-106_JP_TARGET",
+    "grade": "PSA 10",
+    "komp_value_usd": 195.0,
+    "avg_last5_usd": 192.4,
+    "population": 1894,
+    "sales_volume": 267,
+    "latest_sale_note": "SNKRDUNK $195-$200 Dec 13-15"
+  },
+  {
+    "komp_id": 5,
+    "card_id": "ST18-005_JP_TARGET",
+    "grade": "PSA 10",
+    "komp_value_usd": 265.0,
+    "avg_last5_usd": 228.5,
+    "population": 2366,
+    "sales_volume": 433,
+    "latest_sale_note": "SNKRDUNK $235-$265; 1Y +72.2%"
+  },
+  {
+    "komp_id": 6,
+    "card_id": "ST18-005_JP_TARGET",
+    "grade": "CGC PRI 10",
+    "komp_value_usd": 186.0,
+    "avg_last5_usd": null,
+    "population": null,
+    "sales_volume": 31,
+    "latest_sale_note": "Last sold $186"
+  },
+  {
+    "komp_id": 7,
+    "card_id": "OP11-080_JP_TARGET",
+    "grade": "PSA 10",
+    "komp_value_usd": 479.0,
+    "avg_last5_usd": null,
+    "population": null,
+    "sales_volume": 564,
+    "latest_sale_note": "Last sold $479"
+  },
+  {
+    "komp_id": 8,
+    "card_id": "OP01-016_JP_TARGET",
+    "grade": "PSA 10",
+    "komp_value_usd": 251.0,
+    "avg_last5_usd": null,
+    "population": null,
+    "sales_volume": 7,
+    "latest_sale_note": "Heroines Vol.2 Last sold $251"
+  }
+]

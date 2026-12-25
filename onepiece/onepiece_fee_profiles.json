@@ -1,0 +1,26 @@
+[
+  {
+    "profile_id": "CGC_HK_25",
+    "grading_fee_usd": 23.0,
+    "fx_pct": 4.0,
+    "ship_per_card_usd": 2.0,
+    "exit_slippage_pct": 15.0,
+    "turnaround_days": 95
+  },
+  {
+    "profile_id": "PSA_BULK_VN",
+    "grading_fee_usd": 55.0,
+    "fx_pct": 4.0,
+    "ship_per_card_usd": 2.0,
+    "exit_slippage_pct": 15.0,
+    "turnaround_days": 210
+  },
+  {
+    "profile_id": "SNKRDUNK_DIRECT",
+    "grading_fee_usd": 0.0,
+    "fx_pct": 4.0,
+    "ship_per_card_usd": 2.5,
+    "exit_slippage_pct": 15.0,
+    "turnaround_days": 20
+  }
+]

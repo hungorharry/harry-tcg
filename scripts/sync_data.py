@@ -44,6 +44,17 @@ PREFIX_TO_TCG = {
     "P": "Pokemon CN",
 }
 
+# Bảng gộp thêm: (tên bảng SQL, thư mục, tên file). Thứ tự giữ đúng khóa ngoại.
+EXTRA_TABLES = [
+    ("cards", "onepiece", "onepiece_cards"),
+    ("snkrdunk_quotes", "onepiece", "onepiece_snkrdunk_quotes"),
+    ("komptcg_verified_sales", "onepiece", "onepiece_komptcg_sales"),
+    ("ebay_listings", "onepiece", "onepiece_ebay_listings"),
+    ("fee_profiles", "onepiece", "onepiece_fee_profiles"),
+    ("pokemon_grading_pop", "pokemon", "pokemon_grading_pop"),
+    ("pokemon_cn_sets", "pokemon", "pokemon_cn_sets"),
+]
+
 
 def slugify(text: str, max_len: int = 50) -> str:
     """Chuyển tiêu đề tiếng Việt thành slug ASCII an toàn cho tên file."""
@@ -509,6 +520,9 @@ def build_clean_sqlite(data: dict[str, Any]) -> None:
         ],
     )
 
+    for table, _, _ in EXTRA_TABLES:
+        insert_rows(cur, table, data[table], list(data[table][0].keys()))
+
     conn.commit()
     fk_errors = cur.execute("PRAGMA foreign_key_check").fetchall()
     assert not fk_errors, f"Lỗi khóa ngoại SQLite: {fk_errors}"
@@ -628,6 +642,10 @@ def sync_and_verify() -> None:
         "onepiece_manga_prices": op_manga_prices,
         "onepiece_sp_floral_prices": op_sp_floral,
     }
+    for table, folder, name in EXTRA_TABLES:
+        rows = read_json(ROOT / folder / f"{name}.json")
+        write_csv(ROOT / folder / f"{name}.csv", rows)
+        db_payload[table] = rows
     build_clean_sqlite(db_payload)
 
     # Sinh assets/db.js cho web viewer

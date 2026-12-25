@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thư Viện Ảnh & Khung Đo Đạc Fee One Piece TCG (eBay JP × SNKRDUNK JP × KompTCG)</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --line:#334155; --txt:#f1f5f9; --muted:#94a3b8; --acc:#38bdf8; --ok:#22c55e; --warn:#eab308; --bad:#ef4444; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); padding:20px; }
+  .wrap { max-width:1360px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:22px; }
+  .sub { color:var(--muted); font-size:13px; margin-bottom:16px; }
+  .sub a { color:var(--acc); text-decoration:none; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:16px; }
+  .controls { display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:12px; }
+  label { display:block; font-size:12px; color:var(--muted); margin-bottom:4px; }
+  input, select { width:100%; padding:7px 9px; border-radius:8px; border:1px solid var(--line); background:#0b1220; color:var(--txt); font-size:13px; }
+  .stats { display:flex; flex-wrap:wrap; gap:14px; font-size:13px; margin-top:10px; color:var(--muted); }
+  .stats b { color:var(--txt); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; }
+  .item { background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .thumb { background:#0b1220; height:240px; display:flex; align-items:center; justify-content:center; padding:8px; position:relative; }
+  .thumb img { max-height:100%; max-width:100%; object-fit:contain; border-radius:6px; }
+  .badge { position:absolute; top:8px; left:8px; background:rgba(15,23,42,.88); border:1px solid var(--line); padding:3px 8px; border-radius:6px; font-size:11px; font-weight:600; }
+  .badge.kb { left:auto; right:8px; color:var(--muted); }
+  .body { padding:12px; display:flex; flex-direction:column; gap:8px; flex:1; }
+  .title { font-size:13px; font-weight:600; line-height:1.35; min-height:36px; }
+  .meta { font-size:12px; color:var(--muted); line-height:1.4; }
+  .metrics { background:#0b1220; border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:12px; display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+  .metrics div span { display:block; color:var(--muted); font-size:11px; }
+  .pos { color:var(--ok); font-weight:700; }
+  .neg { color:var(--bad); font-weight:700; }
+  .neu { color:var(--warn); font-weight:700; }
+  .actions { display:flex; gap:8px; margin-top:auto; }
+  .btn { flex:1; display:inline-block; text-align:center; background:#0284c7; color:#fff; text-decoration:none; padding:7px 8px; border-radius:8px; font-size:12px; font-weight:600; }
+  .btn.sec { background:#334155; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Thư Viện Ảnh Thật & Khung Đo Đạc Fee (eBay JP × SNKRDUNK JP × KompTCG)</h1>
+  <div class="sub">Đã cập nhật giá thực tế SNKRDUNK JP (¥0 fee) · <a href="index.html">← Quay lại Cơ sở dữ liệu chính</a></div>
+
+  <div class="panel">
+    <div class="controls">
+      <div><label>Tìm mã / tên thẻ</label><input id="q" placeholder="VD: OP11-080, Nami, Hancock..."></div>
+      <div><label>Shop eBay</label>
+        <select id="store">
+          <option value="ALL">Tất cả (2 shop)</option>
+          <option value="tcg-from-japan">tcg-from-japan</option>
+          <option value="japan_world_shop">japan_world_shop</option>
+        </select>
+      </div>
+      <div><label>Giảm giá Offer (%)</label><input id="offerPct" type="number" value="18" min="0" max="50"></div>
+      <div><label>Chế độ chấm điểm</label>
+        <select id="gradeMode">
+          <option value="23">CGC HK lô 25 thẻ (+$23)</option>
+          <option value="55">PSA Bulk VN (+$55)</option>
+          <option value="0">Không chấm / Giữ Raw ($0)</option>
+        </select>
+      </div>
+      <div><label>Ship Nhật→VN (250k) chia N lá</label><input id="batchN" type="number" value="5" min="1" max="25"></div>
+      <div><label>Phí FX (%) / Phí bán ra (%)</label>
+        <div style="display:flex;gap:6px;"><input id="fxPct" type="number" value="4" min="0" max="15"><input id="exitPct" type="number" value="15" min="0" max="30"></div>
+      </div>
+    </div>
+    <div class="stats" id="stats"></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</div>
+
+<script>
+const ITEMS = [{"store": "tcg-from-japan", "item_id": "227195845125", "card_code": "OP11-106", "title": "Zeus OP11-106 SP EGGHEAD CRISIS EB04 Nami ONE PIECE Card Japanese 2026 NM", "price_usd": 219.3, "has_best_offer": true, "psa10_ref": 195.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": 55555, "snkr_psa10_jpy": 31980, "snkr_url": "https://snkrdunk.com/apparels/751309", "ref_note": "KompTCG PSA10: $195 | SNKRDUNK JP: PSA10 ¥31,980 (~$206)", "img": "raw_ebay/images_20_350/tcg-from-japan_OP11-106_227195845125.webp", "img_kb": 48.2, "url": "https://www.ebay.com/itm/227195845125"}, {"store": "tcg-from-japan", "item_id": "227612587200", "card_code": "ST29-001", "title": "Luffy ST29-001 ONE PIECE Magazine Heroines Vol.21 Promo 20 Set Japanese 2026 NM", "price_usd": 198.95, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_ST29-001_227612587200.webp", "img_kb": 74.0, "url": "https://www.ebay.com/itm/227612587200"}, {"store": "tcg-from-japan", "item_id": "227143404006", "card_code": "OP09-119", "title": "Luffy OP09-119 SEC ONE PIECE Card Game 3rd ANNIVERSARY SET 2025 Japanese NM", "price_usd": 180.95, "has_best_offer": true, "psa10_ref": 150.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "KompTCG PSA10: $150 (414 sales) | SNKRDUNK $163", "img": "raw_ebay/images_20_350/tcg-from-japan_OP09-119_227143404006.webp", "img_kb": 48.1, "url": "https://www.ebay.com/itm/227143404006"}, {"store": "tcg-from-japan", "item_id": "227295760606", "card_code": "ST30-001", "title": "Luffy Ace ST30-001 L 5 Set Start Deck EX ONE PIECE Card Japanese 2026 NM", "price_usd": 134.6, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "ARB(Crossover BGS Black Label) Raw:$33.53 PSA10:", "img": "raw_ebay/images_20_350/tcg-from-japan_ST30-001_227295760606.webp", "img_kb": 58.0, "url": "https://www.ebay.com/itm/227295760606"}, {"store": "tcg-from-japan", "item_id": "227188335770", "card_code": "ST13-015", "title": "Luffy ST13-015 SR ONE PIECE Card Game 2nd ANNIVERSARY SET 2024 Japanese NM", "price_usd": 129.95, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_ST13-015_227188335770.webp", "img_kb": 47.7, "url": "https://www.ebay.com/itm/227188335770"}, {"store": "tcg-from-japan", "item_id": "227612416888", "card_code": "ST29-001", "title": "Luffy ST29-001 ONE PIECE Magazine Heroines Vol.21 Promo 10 Set Japanese 2026 NM", "price_usd": 97.75, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_ST29-001_227612416888.webp", "img_kb": 74.7, "url": "https://www.ebay.com/itm/227612416888"}, {"store": "tcg-from-japan", "item_id": "227585247969", "card_code": "OP14-041", "title": "Boa Hancock OP14-041 L Heroines Edition Vol.2 ONE PIECE Card Japanese NM 2026", "price_usd": 72.1, "has_best_offer": true, "psa10_ref": 226.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": 9700, "snkr_psa10_jpy": 35000, "snkr_url": "https://snkrdunk.com/apparels/911927", "ref_note": "SNKRDUNK JP: RawA ¥9,700 (~$63) / PSA10 ¥35,000 (~$226)", "img": "raw_ebay/images_20_350/tcg-from-japan_OP14-041_227585247969.webp", "img_kb": 47.7, "url": "https://www.ebay.com/itm/227585247969"}, {"store": "tcg-from-japan", "item_id": "227188353773", "card_code": "OP02-013", "title": "Ace OP02-013 SR ONE PIECE Card Game 2nd ANNIVERSARY SET 2024 Japanese NM", "price_usd": 71.4, "has_best_offer": true, "psa10_ref": 78.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "SNKRDUNK: PSA10 $78 (RawA $62)", "img": "raw_ebay/images_20_350/tcg-from-japan_OP02-013_227188353773.webp", "img_kb": 54.9, "url": "https://www.ebay.com/itm/227188353773"}, {"store": "tcg-from-japan", "item_id": "227265358737", "card_code": "OP11-041", "title": "Nami OP11-041 Official Playmat Whole Cake Island Arc Promo Card Only Japanese NM", "price_usd": 59.9, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "ARB(Crossover BGS Black Label) Raw:N/A PSA10:", "img": "raw_ebay/images_20_350/tcg-from-japan_OP11-041_227265358737.webp", "img_kb": 41.7, "url": "https://www.ebay.com/itm/227265358737"}, {"store": "tcg-from-japan", "item_id": "227348221365", "card_code": "OP07-109", "title": "Monkey D Luffy SR OP07-109  ONE PIECE DAY'24 Promo Card Collection Japanese NM", "price_usd": 57.75, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_OP07-109_227348221365.webp", "img_kb": 36.1, "url": "https://www.ebay.com/itm/227348221365"}, {"store": "tcg-from-japan", "item_id": "227612401184", "card_code": "ST29-001", "title": "Luffy ST29-001 ONE PIECE Magazine Heroines Vol.21 Promo 5 Set Japanese 2026 NM", "price_usd": 51.95, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_ST29-001_227612401184.webp", "img_kb": 55.5, "url": "https://www.ebay.com/itm/227612401184"}, {"store": "tcg-from-japan", "item_id": "227583671835", "card_code": "OP11-041", "title": "Nami OP11-041 L Heroines Edition Vol.2 ONE PIECE Card Japanese NM 2026", "price_usd": 48.7, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "ARB(Crossover BGS Black Label) Raw:N/A PSA10:", "img": "raw_ebay/images_20_350/tcg-from-japan_OP11-041_227583671835.webp", "img_kb": 48.5, "url": "https://www.ebay.com/itm/227583671835"}, {"store": "tcg-from-japan", "item_id": "227585336213", "card_code": "EB05-055", "title": "Nami Kentaro Yabuki EB05-055 SR-P Heroines Vol.2 ONE PIECE Japanese NM 2026", "price_usd": 46.65, "has_best_offer": true, "psa10_ref": 142.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": 5500, "snkr_psa10_jpy": 22000, "snkr_url": "https://snkrdunk.com/apparels/911917", "ref_note": "SNKRDUNK JP (Thường): RawA ¥5,500 (~$35) / PSA10 ¥22,000 (~$142)", "img": "raw_ebay/images_20_350/tcg-from-japan_EB05-055_227585336213.webp", "img_kb": 46.5, "url": "https://www.ebay.com/itm/227585336213"}, {"store": "tcg-from-japan", "item_id": "227143410853", "card_code": "OP07-118", "title": "Sabo OP07-118 SEC ONE PIECE Card Game 3rd ANNIVERSARY SET 2025 Japanese NM", "price_usd": 38.55, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_OP07-118_227143410853.webp", "img_kb": 48.5, "url": "https://www.ebay.com/itm/227143410853"}, {"store": "tcg-from-japan", "item_id": "227619612868", "card_code": "OP18-118", "title": "Monkey D Luffy OP18-118 SEC-P DOMINANCE OF GOD ONE PIECE Card Japanese NM 2026", "price_usd": 22.7, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_OP18-118_227619612868.webp", "img_kb": 34.5, "url": "https://www.ebay.com/itm/227619612868"}, {"store": "tcg-from-japan", "item_id": "227590762827", "card_code": "N/A", "title": "DON!! Card Nami & Robin Super Paralle Heroines Vol.2 ONE PIECE Japanese NM 2026", "price_usd": 21.55, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/tcg-from-japan_OP_227590762827.webp", "img_kb": 54.1, "url": "https://www.ebay.com/itm/227590762827"}, {"store": "japan_world_shop", "item_id": "226740578848", "card_code": "OP11-080", "title": "Gear 2 OP11-080 Luffy Parallel Rare A Fist of Divine Speed ONE PIECE Japanese NM", "price_usd": 299.75, "has_best_offer": true, "psa10_ref": 479.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": 34500, "snkr_psa10_jpy": 58400, "snkr_url": "https://snkrdunk.com/apparels/520548", "ref_note": "KompTCG PSA10: $479 (564 sales) | SNKRDUNK JP: RawA ¥34.5k / PSA10 ¥58.4k", "img": "raw_ebay/images_20_350/japan_world_shop_OP11-080_226740578848.webp", "img_kb": 39.4, "url": "https://www.ebay.com/itm/226740578848"}, {"store": "japan_world_shop", "item_id": "227295854889", "card_code": "ST30-001", "title": "Luffy Ace ST30-001 L-P Start Deck EX Bonus Pack ONE PIECE Card Japanese 2026 NM", "price_usd": 293.94, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "ARB(Crossover BGS Black Label) Raw:$33.53 PSA10:", "img": "raw_ebay/images_20_350/japan_world_shop_ST30-001_227295854889.webp", "img_kb": 44.5, "url": "https://www.ebay.com/itm/227295854889"}, {"store": "japan_world_shop", "item_id": "227235514138", "card_code": "OP12-014", "title": "Hancock SP-SPC OP12-014 Adventure on KAMI’s Island ONE PIECE Card Japanese NM", "price_usd": 292.94, "has_best_offer": true, "psa10_ref": 323.31, "cgc_pri_ref": null, "snkr_raw_a_jpy": 27800, "snkr_psa10_jpy": 49000, "snkr_url": "https://snkrdunk.com/apparels/764614", "ref_note": "KompTCG PSA10: $323 | SNKRDUNK JP: RawA ¥27.8k (~$179) / PSA10 ¥49k (~$316)", "img": "raw_ebay/images_20_350/japan_world_shop_OP12-014_227235514138.webp", "img_kb": 46.8, "url": "https://www.ebay.com/itm/227235514138"}, {"store": "japan_world_shop", "item_id": "227235518111", "card_code": "ST26-005", "title": "Luffy SP-SPC ST26-005 Adventure on KAMI’s Island ONE PIECE Card Japanese NM", "price_usd": 249.94, "has_best_offer": true, "psa10_ref": 210.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "KompTCG/SNKRDUNK: PSA10 $210 (RawA $136)", "img": "raw_ebay/images_20_350/japan_world_shop_ST26-005_227235518111.webp", "img_kb": 47.1, "url": "https://www.ebay.com/itm/227235518111"}, {"store": "japan_world_shop", "item_id": "226699856443", "card_code": "ST18-005", "title": "ONE PIECE Card Luffy-Taro ST18-005 SR SP A Fist of Divine Speed Japanese NM", "price_usd": 214.94, "has_best_offer": true, "psa10_ref": 265.0, "cgc_pri_ref": 186.0, "snkr_raw_a_jpy": 19500, "snkr_psa10_jpy": 41900, "snkr_url": "https://snkrdunk.com/apparels/520558", "ref_note": "KompTCG PSA10: $265 / CGC Pri10: $186 | SNKRDUNK JP: RawA ¥19.5k (~$126) / PSA10 ¥41.9k", "img": "raw_ebay/images_20_350/japan_world_shop_ST18-005_226699856443.webp", "img_kb": 50.5, "url": "https://www.ebay.com/itm/226699856443"}, {"store": "japan_world_shop", "item_id": "227590732255", "card_code": "OP01-016", "title": "Nami OP01-016 R-SPC Heroines Edition Vol.2 ONE PIECE Card Japanese 2026 NM", "price_usd": 152.3, "has_best_offer": true, "psa10_ref": 251.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": 19980, "snkr_psa10_jpy": 43000, "snkr_url": "https://snkrdunk.com/apparels/911922", "ref_note": "KompTCG PSA10: $251 (7 sales) | SNKRDUNK JP: RawA ¥19,980 (~$129) / PSA10 ¥43k", "img": "raw_ebay/images_20_350/japan_world_shop_OP01-016_227590732255.webp", "img_kb": 39.1, "url": "https://www.ebay.com/itm/227590732255"}, {"store": "japan_world_shop", "item_id": "227195967221", "card_code": "PRB02-014", "title": "Sabo PRB02-014 SP SR Egghead Crisis EB-04 One Piece Card Japanese 2026 NM", "price_usd": 136.94, "has_best_offer": true, "psa10_ref": 152.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": 23500, "snkr_url": "https://snkrdunk.com/apparels/751311", "ref_note": "SNKRDUNK JP: RawB ¥13,800 (~$89) / PSA10 ¥23,500 (~$152)", "img": "raw_ebay/images_20_350/japan_world_shop_PRB02-014_227195967221.webp", "img_kb": 47.6, "url": "https://www.ebay.com/itm/227195967221"}, {"store": "japan_world_shop", "item_id": "226640204822", "card_code": "OP06-119", "title": "Sanji SEC OP06-119 SP Parallel A Fist of Divine Speed ONE PIECE Card Japanese NM", "price_usd": 136.94, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_OP06-119_226640204822.webp", "img_kb": 45.1, "url": "https://www.ebay.com/itm/226640204822"}, {"store": "japan_world_shop", "item_id": "226699883951", "card_code": "ST16-004", "title": "ONE PIECE Card Shanks ST16-004 SR SP Parallel A Fist of Divine Speed Japanese NM", "price_usd": 136.94, "has_best_offer": true, "psa10_ref": 147.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": 14000, "snkr_psa10_jpy": 22800, "snkr_url": "https://snkrdunk.com/apparels/520557", "ref_note": "SNKRDUNK JP: RawA ¥14,000 (~$90) / PSA10 ¥22,800 (~$147)", "img": "raw_ebay/images_20_350/japan_world_shop_ST16-004_226699883951.webp", "img_kb": 44.7, "url": "https://www.ebay.com/itm/226699883951"}, {"store": "japan_world_shop", "item_id": "226737771108", "card_code": "ST18-002", "title": "O-Nami ST18-002 C 8 Pack Battle Prize Winner Promo One Piece Card Japanese NM", "price_usd": 109.81, "has_best_offer": true, "psa10_ref": 145.0, "cgc_pri_ref": 200.0, "snkr_raw_a_jpy": 11999, "snkr_psa10_jpy": 25000, "snkr_url": "https://snkrdunk.com/apparels/537530", "ref_note": "KompTCG PSA10: $145 / CGC Pri10: $200 | SNKRDUNK JP: RawA ¥11,999 (~$77) / PSA10 ¥25k", "img": "raw_ebay/images_20_350/japan_world_shop_ST18-002_226737771108.webp", "img_kb": 38.1, "url": "https://www.ebay.com/itm/226737771108"}, {"store": "japan_world_shop", "item_id": "227656917906", "card_code": "ST29-001", "title": "Luffy ST29-001 ONE PIECE Magazine Heroines Vol.21 Promo 10 Set Japanese 2026 NM", "price_usd": 97.7, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_ST29-001_227656917906.webp", "img_kb": 31.5, "url": "https://www.ebay.com/itm/227656917906"}, {"store": "japan_world_shop", "item_id": "227219228512", "card_code": "P-033", "title": "Monkey D. Luffy P-033 Promo Jump ONE PIECE Card Game Japanese Limited NM", "price_usd": 69.75, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_P-033_227219228512.webp", "img_kb": 36.1, "url": "https://www.ebay.com/itm/227219228512"}, {"store": "japan_world_shop", "item_id": "226887714972", "card_code": "PRB02-012", "title": "Nami PRB02-012 R One Piece Card The Best Vol.2 One Piece Card Japanese NM", "price_usd": 66.07, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_PRB02-012_226887714972.webp", "img_kb": 40.8, "url": "https://www.ebay.com/itm/226887714972"}, {"store": "japan_world_shop", "item_id": "227235520630", "card_code": "P-105", "title": "Sabo SP-SPC P-105 Adventure on KAMI’s Island ONE PIECE Card Japanese NM", "price_usd": 54.7, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_P-105_227235520630.webp", "img_kb": 46.8, "url": "https://www.ebay.com/itm/227235520630"}, {"store": "japan_world_shop", "item_id": "227590754200", "card_code": "OP11-041", "title": "Nami OP11-041 L Heroines Edition Vol.2 ONE PIECE Card Japanese 2026 NM", "price_usd": 48.35, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "ARB(Crossover BGS Black Label) Raw:N/A PSA10:", "img": "raw_ebay/images_20_350/japan_world_shop_OP11-041_227590754200.webp", "img_kb": 39.6, "url": "https://www.ebay.com/itm/227590754200"}, {"store": "japan_world_shop", "item_id": "227590700692", "card_code": "EB05-055", "title": "Nami Kentaro Yabuki EB05-055 SR-P Heroines Vol.2 ONE PIECE Japanese NM 2026", "price_usd": 46.2, "has_best_offer": true, "psa10_ref": 142.0, "cgc_pri_ref": null, "snkr_raw_a_jpy": 5500, "snkr_psa10_jpy": 22000, "snkr_url": "https://snkrdunk.com/apparels/911917", "ref_note": "SNKRDUNK JP (Thường): RawA ¥5,500 (~$35) / PSA10 ¥22,000 (~$142)", "img": "raw_ebay/images_20_350/japan_world_shop_EB05-055_227590700692.webp", "img_kb": 32.7, "url": "https://www.ebay.com/itm/227590700692"}, {"store": "japan_world_shop", "item_id": "226786645139", "card_code": "OP12-020", "title": "Roronoa Zoro L OP12-020 Parallel Legacy of the Master ONE PIECE Card Japanese NM", "price_usd": 38.15, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_OP12-020_226786645139.webp", "img_kb": 42.6, "url": "https://www.ebay.com/itm/226786645139"}, {"store": "japan_world_shop", "item_id": "227590800765", "card_code": "N/A", "title": "DON!! Card Nami & Robin Super Paralle Heroines Vol.2 ONE PIECE English 2026 NM", "price_usd": 21.5, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_OP_227590800765.webp", "img_kb": 28.2, "url": "https://www.ebay.com/itm/227590800765"}, {"store": "japan_world_shop", "item_id": "227590762581", "card_code": "EB05-061", "title": "Nami SEC Parallel EB05-061 Heroines Edition Vol.2 ONE PIECE Card Japanese NM", "price_usd": 20.88, "has_best_offer": true, "psa10_ref": null, "cgc_pri_ref": null, "snkr_raw_a_jpy": null, "snkr_psa10_jpy": null, "snkr_url": "", "ref_note": "UNMATCHED_NEED_VERIFY", "img": "raw_ebay/images_20_350/japan_world_shop_EB05-061_227590762581.webp", "img_kb": 25.4, "url": "https://www.ebay.com/itm/227590762581"}];
+const FX_VND = 26000;
+const JPY_PER_USD = 155;
+
+function render() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const st = document.getElementById('store').value;
+  const offerPct = Number(document.getElementById('offerPct').value) || 0;
+  const gradeFee = Number(document.getElementById('gradeMode').value) || 0;
+  const batchN = Math.max(1, Number(document.getElementById('batchN').value) || 5);
+  const fxPct = Number(document.getElementById('fxPct').value) || 0;
+  const exitPct = Number(document.getElementById('exitPct').value) || 0;
+  const shipPerCard = (250000 / FX_VND) / batchN;
+
+  const list = ITEMS.filter(it => {
+    if (st !== 'ALL' && it.store !== st) return false;
+    if (q && !(it.title.toLowerCase().includes(q) || it.card_code.toLowerCase().includes(q))) return false;
+    return true;
+  });
+
+  document.getElementById('stats').innerHTML =
+    `<span>Hiển thị: <b>${list.length} / ${ITEMS.length}</b> lá có ảnh .webp</span>` +
+    `<span>Ship/lá: <b>$${shipPerCard.toFixed(2)}</b> (~${Math.round(250000/batchN/1000)}k)</span>` +
+    `<span>Phí chấm: <b>$${gradeFee}</b></span>` +
+    `<span>Quy đổi: <b>155¥/$ · 26.000đ/$</b></span>`;
+
+  document.getElementById('grid').innerHTML = list.map(it => {
+    const buyPrice = it.has_best_offer ? it.price_usd * (1 - offerPct / 100) : it.price_usd;
+    const allIn = buyPrice * (1 + fxPct / 100) + shipPerCard + gradeFee;
+    const vndM = (allIn * FX_VND / 1e6).toFixed(2);
+    let snkrHtml = 'N/A';
+    if (it.snkr_raw_a_jpy) {
+      const sUsd = (it.snkr_raw_a_jpy / JPY_PER_USD).toFixed(0);
+      const diff = buyPrice - Number(sUsd);
+      const cls = diff <= 0 ? 'pos' : 'neg';
+      snkrHtml = `<span class="${cls}">¥${it.snkr_raw_a_jpy.toLocaleString()} (~$${sUsd})</span>`;
+    }
+    let estExit = null, roiHtml = '<span class="neu">Chưa có PSA10 ref</span>';
+    if (it.psa10_ref) {
+      const targetSale = gradeFee === 23 ? (it.cgc_pri_ref || it.psa10_ref * 0.7) : (gradeFee === 55 ? it.psa10_ref : it.psa10_ref * 0.65);
+      estExit = targetSale * (1 - exitPct / 100);
+      const pnl = estExit - allIn;
+      const roi = (pnl / allIn) * 100;
+      const cls = pnl >= 0 ? 'pos' : 'neg';
+      const lbl = gradeFee === 23 ? (it.cgc_pri_ref ? 'CGC Pri10' : 'CGC 10 (~70%)') : (gradeFee === 55 ? 'PSA 10' : 'Raw Ref');
+      roiHtml = `<span class="${cls}">${pnl >= 0 ? '+' : ''}$${pnl.toFixed(0)} (${roi >= 0 ? '+' : ''}${roi.toFixed(0)}%) · ${lbl}</span>`;
+    }
+    const snkrBtn = it.snkr_url ? `<a class="btn sec" href="${it.snkr_url}" target="_blank" rel="noopener">SNKRDUNK JP ↗</a>` : '';
+    return `<div class="item">
+      <div class="thumb">
+        <span class="badge">${it.card_code} · ${it.store}</span>
+        <span class="badge kb">${it.img_kb} KB</span>
+        <img src="${it.img}" alt="${it.title}" loading="lazy">
+      </div>
+      <div class="body">
+        <div class="title">${it.title}</div>
+        <div class="meta">${it.ref_note}</div>
+        <div class="metrics">
+          <div><span>eBay treo → Offer (-${offerPct}%)</span><b>$${it.price_usd.toFixed(2)} → $${buyPrice.toFixed(2)}</b></div>
+          <div><span>SNKRDUNK Raw A (¥0 fee)</span>${snkrHtml}</div>
+          <div><span>Vốn All-in eBay (${vndM}tr)</span><b>$${allIn.toFixed(2)}</b></div>
+          <div><span>Dự phóng Lãi/Lỗ (sau -${exitPct}%)</span>${roiHtml}</div>
+        </div>
+        <div class="actions">
+          <a class="btn" href="${it.url}" target="_blank" rel="noopener">eBay ↗</a>
+          ${snkrBtn}
+        </div>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+['q','store','offerPct','gradeMode','batchN','fxPct','exitPct'].forEach(id => {
+  document.getElementById(id).addEventListener('input', render);
+});
+render();
+</script>
+</body>
+</html>

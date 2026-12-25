@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SQL Workbench · Master TCG Normalized DB (Naruto, Gundam, Riftbound, One Piece)</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/sql-wasm.js"></script>
+<style>
+  :root { --bg:#0b1120; --card:#111827; --line:#1f2937; --txt:#f3f4f6; --muted:#9ca3af; --acc:#38bdf8; --ok:#22c55e; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); padding:20px; }
+  .wrap { max-width:1360px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:21px; }
+  .sub { font-size:13px; color:var(--muted); margin-bottom:14px; }
+  .sub a { color:var(--acc); text-decoration:none; margin-right:12px; }
+  .schema { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+  .pill { background:var(--card); border:1px solid var(--line); border-radius:8px; padding:5px 9px; font-size:11.5px; }
+  .pill b { color:var(--acc); }
+  .presets { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:12px; }
+  button { background:#1e293b; color:var(--txt); border:1px solid #334155; padding:7px 11px; border-radius:8px; font-size:12px; cursor:pointer; font-weight:600; }
+  button:hover { border-color:var(--acc); }
+  button.primary { background:#0284c7; border-color:#0284c7; color:#fff; }
+  textarea { width:100%; height:110px; background:#030712; color:#e5e7eb; border:1px solid #334155; border-radius:10px; padding:10px 12px; font-family:Consolas,monospace; font-size:13px; resize:vertical; }
+  .bar { display:flex; align-items:center; justify-content:space-between; margin:10px 0 14px; font-size:12px; color:var(--muted); }
+  .tbl-wrap { overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:10px; }
+  table { width:100%; border-collapse:collapse; font-size:12.5px; }
+  th, td { padding:8px 10px; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }
+  th { background:#0f172a; color:var(--acc); position:sticky; top:0; white-space:nowrap; }
+  td img { width:56px; height:76px; object-fit:contain; border-radius:4px; background:#030712; }
+  td a { color:var(--acc); text-decoration:none; }
+  .err { color:#f87171; padding:12px; font-family:monospace; font-size:13px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>SQL Workbench · Master TCG Database (Naruto + Gundam + Riftbound + One Piece · 716 KB)</h1>
+  <div class="sub">
+    <a href="index.html">← Trang chủ DB</a>
+    <a href="gallery.html">Thư viện Ảnh &amp; Fee</a>
+    <a href="data/tcg_master_normalized.sqlite" download>⬇ Tải tcg_master_normalized.sqlite (716 KB)</a>
+    <a href="data/schema_and_views.sql" target="_blank">Xem schema_and_views.sql</a>
+  </div>
+
+  <div class="schema">
+    <div class="pill"><b>19 Bảng:</b> documents(62) · key_facts(52) · passages(359) · gundam_sets(10) · riftbound_sets(7) · tcg_benchmarks(21)</div>
+    <div class="pill"><b>One Piece 3NF:</b> cards(42) · snkrdunk_quotes(18) · komptcg_verified_sales(8) · ebay_listings(35) · onepiece_arbitrage_slabs(24)</div>
+    <div class="pill"><b>4 Views:</b> v_all_tcg_summary · v_snkrdunk_grading_roi · v_ebay_vs_snkrdunk_spread · v_manga_psa9_mispricing</div>
+  </div>
+
+  <div class="presets">
+    <button class="primary" onclick="runPreset(0)">0. Tổng quan 4 TCG</button>
+    <button class="primary" onclick="runPreset(1)">1. SNKRDUNK JP Raw → PSA 10 (ROI CGC HK)</button>
+    <button onclick="runPreset(2)">2. eBay JP vs SNKRDUNK (%)</button>
+    <button onclick="runPreset(3)">3. Manga PSA 9 Rẻ Hơn Raw A</button>
+    <button onclick="runPreset(4)">4. KompTCG Verified Sales</button>
+    <button onclick="runPreset(5)">5. Gundam Sets</button>
+    <button onclick="runPreset(6)">6. Riftbound Sets</button>
+    <button onclick="runPreset(7)">7. TCG Benchmarks</button>
+    <button onclick="runPreset(8)">8. 35 eBay 1-of-1 (Có Ảnh)</button>
+    <button onclick="runPreset(9)">9. Pokémon M6a Pop (CGC vs TAG)</button>
+  </div>
+
+  <textarea id="sql"></textarea>
+  <div class="bar">
+    <span id="status">Đang tải Master SQLite (716 KB)...</span>
+    <button class="primary" onclick="execSQL()">▶ Chạy SQL (Ctrl+Enter)</button>
+  </div>
+
+  <div class="tbl-wrap" id="out"></div>
+</div>
+
+<script>
+const PRESETS = [
+  "SELECT * FROM v_all_tcg_summary;",
+  "SELECT * FROM v_snkrdunk_grading_roi;",
+  "SELECT * FROM v_ebay_vs_snkrdunk_spread;",
+  "SELECT * FROM v_manga_psa9_mispricing;",
+  "SELECT c.card_code, c.character_name, k.grade, k.komp_value_usd, k.avg_last5_usd, k.population, k.sales_volume, k.latest_sale_note FROM komptcg_verified_sales k JOIN cards c ON k.card_id = c.card_id ORDER BY k.komp_value_usd DESC;",
+  "SELECT * FROM gundam_sets;",
+  "SELECT * FROM riftbound_sets;",
+  "SELECT * FROM tcg_benchmarks;",
+  "SELECT e.item_id, c.card_code, c.character_name, e.store_name, e.asking_price_usd, e.has_best_offer, e.local_image_webp, e.listing_url FROM ebay_listings e JOIN cards c ON e.card_id = c.card_id ORDER BY e.asking_price_usd DESC;",
+  "SELECT set_code, card_number, card_name, grader, total_pop, pristine_10, gem_mint_10, grade_9_5, grade_9, grade_8_5_or_less, pristine_pct, snapshot_date FROM pokemon_grading_pop ORDER BY card_number, grader;"
+];
+
+let db = null;
+
+async function init() {
+  const SQL = await initSqlJs({ locateFile: f => `https://cdnjs.cloudflare.com/ajax/libs/sql.js/1.10.3/${f}` });
+  const buf = await fetch('data/tcg_master_normalized.sqlite').then(r => r.arrayBuffer());
+  db = new SQL.Database(new Uint8Array(buf));
+  runPreset(0);
+}
+
+function runPreset(i) {
+  document.getElementById('sql').value = PRESETS[i];
+  execSQL();
+}
+
+function execSQL() {
+  if (!db) return;
+  const q = document.getElementById('sql').value;
+  const out = document.getElementById('out');
+  const st = document.getElementById('status');
+  try {
+    const t0 = performance.now();
+    const res = db.exec(q);
+    const ms = (performance.now() - t0).toFixed(1);
+    if (!res.length) {
+      out.innerHTML = '<div style="padding:12px">0 rows returned.</div>';
+      st.textContent = `OK (${ms} ms) · 0 dòng`;
+      return;
+    }
+    const { columns, values } = res[0];
+    st.textContent = `OK (${ms} ms) · ${values.length} dòng`;
+    const ths = columns.map(c => `<th>${c}</th>`).join('');
+    const trs = values.map(row => '<tr>' + row.map((v, idx) => {
+      const col = columns[idx];
+      if (v === null || v === undefined) return '<td style="color:#6b7280">NULL</td>';
+      const s = String(v);
+      if (col.includes('image') && s.endsWith('.webp')) return `<td><img src="${s}" loading="lazy"></td>`;
+      if (s.startsWith('http')) return `<td><a href="${s}" target="_blank" rel="noopener">Link ↗</a></td>`;
+      return `<td>${s}</td>`;
+    }).join('') + '</tr>').join('');
+    out.innerHTML = `<table><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table>`;
+  } catch (e) {
+    out.innerHTML = `<div class="err">${e.message}</div>`;
+    st.textContent = 'Lỗi SQL';
+  }
+}
+
+document.getElementById('sql').addEventListener('keydown', e => {
+  if (e.ctrlKey && e.key === 'Enter') execSQL();
+});
+
+init();
+</script>
+</body>
+</html>

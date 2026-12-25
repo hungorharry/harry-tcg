@@ -1,0 +1,8 @@
+﻿quote_id,card_id,market_region,currency,purchase_fee_pct,raw_a_price,raw_b_price,psa9_price,psa10_price,snkrdunk_url,snapshot_date,note
+9,OP11-080_JP_TARGET,JP,JPY,0.0,34500.0,28800.0,31000.0,58400.0,https://snkrdunk.com/apparels/520548,2026-12-18,
+12,OP11-106_JP_TARGET,JP,JPY,0.0,55555.0,49999.0,55000.0,31980.0,https://snkrdunk.com/apparels/751309,2026-12-18,Cần kiểm tra lại: PSA10 thấp hơn Raw A
+13,ST18-002_JP_TARGET,JP,JPY,0.0,11999.0,23000.0,11990.0,25000.0,https://snkrdunk.com/apparels/537530,2026-12-18,Cần kiểm tra lại: Raw B cao hơn Raw A
+14,OP01-016_JP_TARGET,JP,JPY,0.0,19980.0,18000.0,,43000.0,https://snkrdunk.com/apparels/911922,2026-12-18,
+15,OP14-041_JP_TARGET,JP,JPY,0.0,9700.0,,,35000.0,https://snkrdunk.com/apparels/911927,2026-12-18,
+16,EB05-055_JP_TARGET,JP,JPY,0.0,5500.0,4600.0,,22000.0,https://snkrdunk.com/apparels/911917,2026-12-18,
+17,PRB02-014_JP_TARGET,JP,JPY,0.0,,13800.0,,23500.0,https://snkrdunk.com/apparels/751311,2026-12-18,

@@ -82,6 +82,19 @@ DATA TCG/
 
 ---
 
+### D. Bảng gộp từ Firebase 18/12/2026
+| File / bảng | Số dòng | Ghi chú |
+| :--- | :--- | :--- |
+| `onepiece/onepiece_cards` | 34 | Danh mục thẻ, khóa `card_id` cho 3 bảng dưới |
+| `onepiece/onepiece_snkrdunk_quotes` | 7 | Chỉ thẻ chưa có trong bảng manga/SP; cột `note` đánh dấu giá cần kiểm tra |
+| `onepiece/onepiece_komptcg_sales` | 8 | Doanh số KomPTCG |
+| `onepiece/onepiece_ebay_listings` | 35 | Tin eBay JP, ảnh ở `onepiece/images/ebay_jp/` |
+| `onepiece/onepiece_fee_profiles` | 3 | Biểu phí chấm thẻ |
+| `pokemon/pokemon_grading_pop` | 4 | Pop report M6a |
+| `pokemon/pokemon_cn_sets` | 16 | Box Pokemon CN, kèm link nguồn |
+
+---
+
 ## 2.5. Sơ đồ quan hệ SQL (ERD — 3NF)
 
 ```mermaid
